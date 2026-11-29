@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-11-28",
-   "diaLiturgico": "Sábado de la 34a semana del Tiempo Ordinario",
-   "cita": "Evangelio según San Lucas 21,34-36.",
-   "texto": "Jesús dijo a sus discípulos:\n\"Tengan cuidado de no dejarse aturdir por los excesos, la embriaguez y las preocupaciones de la vida, para que ese día no caiga de improviso sobre ustedes\ncomo una trampa, porque sobrevendrá a todos los hombres en toda la tierra.\nEstén prevenidos y oren incesantemente, para quedar a salvo de todo lo que ha de ocurrir. Así podrán comparecer seguros ante el Hijo del hombre\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Apocalipsis 22,1-7"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 95(94),1-2.3-5.6-7"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 21,34-36"
-    }
-   ]
-  },
   {
    "fecha": "2026-11-29",
    "diaLiturgico": "1er domingo de Adviento",
@@ -143,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 9,27-31"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-05",
+   "diaLiturgico": "Sábado de la 1a semana de Adviento",
+   "cita": "Evangelio según San Mateo 9,35-38.10,1.6-8.",
+   "texto": "Jesús recorría todas las ciudades y los pueblos, enseñando en las sinagogas, proclamando la Buena Noticia del Reino y curando todas las enfermedades y dolencias.\nAl ver a la multitud, tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor.\nEntonces dijo a sus discípulos: \"La cosecha es abundante, pero los trabajadores son pocos.\nRueguen al dueño de los sembrados que envíe trabajadores para la cosecha.\"\nJesús convocó a sus doce discípulos y les dio el poder de expulsar a los espíritus impuros y de curar cualquier enfermedad o dolencia.\n\"Vayan, en cambio, a las ovejas perdidas del pueblo de Israel.\nPor el camino, proclamen que el Reino de los Cielos está cerca.\nCuren a los enfermos, resuciten a los muertos, purifiquen a los leprosos, expulsen a los demonios. Ustedes han recibido gratuitamente, den también gratuitamente.\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 30,19-21.23-26"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 147(146),1-2.3-4.5-6"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 9,35-38.10,1.6-8"
     }
    ]
   }
