@@ -1,31 +1,7 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-11-29",
-   "diaLiturgico": "1er domingo de Adviento",
-   "cita": "Evangelio según San Marcos 13,33-37.",
-   "texto": "En aquél tiempo, Jesús dijo a sus discípulos:\n\"Tengan cuidado y estén prevenidos, porque no saben cuándo llegará el momento.\nSerá como un hombre que se va de viaje, deja su casa al cuidado de sus servidores, asigna a cada uno su tarea, y recomienda al portero que permanezca en vela.\nEstén prevenidos, entonces, porque no saben cuándo llegará el dueño de casa, si al atardecer, a medianoche, al canto del gallo o por la mañana.\nNo sea que llegue de improviso y los encuentre dormidos.\nY esto que les digo a ustedes, lo digo a todos: ¡Estén prevenidos!\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 63,16b-17.19b.64,2b-7"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 80(79),2ac.3b.15-16.18-19"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Carta I de San Pablo a los Corintios 1,3-9"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Marcos 13,33-37"
-    }
-   ]
-  },
   {
    "fecha": "2026-11-30",
    "diaLiturgico": "",
@@ -143,6 +119,30 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 9,35-38.10,1.6-8"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-06",
+   "diaLiturgico": "2o domingo de Adviento",
+   "cita": "Evangelio según San Marcos 1,1-8.",
+   "texto": "Comienzo de la Buena Noticia de Jesús, Mesías, Hijo de Dios.\nComo está escrito en el libro del profeta Isaías: Mira, yo envío a mi mensajero delante de ti para prepararte el camino.\nUna voz grita en el desierto: Preparen el camino del Señor, allanen sus senderos,\nasí se presentó Juan el Bautista en el desierto, proclamando un bautismo de conversión para el perdón de los pecados.\nToda la gente de Judea y todos los habitantes de Jerusalén acudían a él, y se hacían bautizar en las aguas del Jordán, confesando sus pecados.\nJuan estaba vestido con una piel de camello y un cinturón de cuero, y se alimentaba con langostas y miel silvestre. Y predicaba, diciendo:\n\"Detrás de mí vendrá el que es más poderoso que yo, y yo ni siquiera soy digno de ponerme a sus pies para desatar la correa de sus sandalias.\nYo los he bautizado a ustedes con agua, pero él los bautizará con el Espíritu Santo\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 40,1-5.9-11"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 85(84),9ab-10.11-12.13-14"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Epístola I de San Pedro 3,8-14"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Marcos 1,1-8"
     }
    ]
   }
