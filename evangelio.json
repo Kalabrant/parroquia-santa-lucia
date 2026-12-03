@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-02",
-   "diaLiturgico": "Miércoles de la 1a semana de Adviento",
-   "cita": "Evangelio según San Mateo 15,29-37.",
-   "texto": "Jesús llegó a orillas del mar de Galilea y, subiendo a la montaña, se sentó.\nUna gran multitud acudió a él, llevando paralíticos, lisiados, ciegos, mudos y muchos otros enfermos. Los pusieron a sus pies y él los curó.\nLa multitud se admiraba al ver que los mudos hablaban, los inválidos quedaban curados, los paralíticos caminaban y los ciegos recobraban la vista. Y todos glorificaban al Dios de Israel.\nEntonces Jesús llamó a sus discípulos y les dijo: \"Me da pena esta multitud, porque hace tres días que están conmigo y no tienen qué comer. No quiero despedirlos en ayunas, porque podrían desfallecer en el camino\".\nLos discípulos le dijeron: \"¿Y dónde podríamos conseguir en este lugar despoblado bastante cantidad de pan para saciar a tanta gente?\".\nJesús les dijo: \"¿Cuántos panes tienen?\". Ellos respondieron: \"Siete y unos pocos pescados\".\nEl ordenó a la multitud que se sentara en el suelo;\ndespués, tomó los panes y los pescados, dio gracias, los partió y los dio a los discípulos. Y ellos los distribuyeron entre la multitud.\nTodos comieron hasta saciarse, y con los pedazos que sobraron se llenaron siete canastas.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 25,6-10a"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 23(22),1-3a.3b-4.5.6"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 15,29-37"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-03",
    "diaLiturgico": "Jueves de la 1a semana de Adviento",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 1,26-38"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "diaLiturgico": "Miércoles de la 2a semana de Adviento",
+   "cita": "Evangelio según San Mateo 11,28-30.",
+   "texto": "Jesús tomó la palabra y dijo:\n\"Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.\nCarguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio.\nPorque mi yugo es suave y mi carga liviana.\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 40,25-31"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 103(102),1-2.3-4.8.10"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 11,28-30"
     }
    ]
   }
