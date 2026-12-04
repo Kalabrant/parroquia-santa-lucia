@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-03",
-   "diaLiturgico": "Jueves de la 1a semana de Adviento",
-   "cita": "Evangelio según San Mateo 7,21.24-27.",
-   "texto": "Jesús dijo a sus discípulos:\n\"No son los que me dicen: 'Señor, Señor', los que entrarán en el Reino de los Cielos, sino los que cumplen la voluntad de mi Padre que está en el cielo.\nAsí, todo el que escucha las palabras que acabo de decir y las pone en práctica, puede compararse a un hombre sensato que edificó su casa sobre roca.\nCayeron las lluvias, se precipitaron los torrentes, soplaron los vientos y sacudieron la casa; pero esta no se derrumbó porque estaba construida sobre roca.\nAl contrario, el que escucha mis palabras y no las practica, puede compararse a un hombre insensato, que edificó su casa sobre arena.\nCayeron las lluvias, se precipitaron los torrentes, soplaron los vientos y sacudieron la casa: esta se derrumbó, y su ruina fue grande\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 26,1-6"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 118(117),1.8-9.19-21.25-27a"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 7,21.24-27"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-04",
    "diaLiturgico": "Viernes de la 1a semana de Adviento",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 11,28-30"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "diaLiturgico": "Jueves de la 2a semana de Adviento",
+   "cita": "Evangelio según San Mateo 11,11-15.",
+   "texto": "Jesús dijo a la multitud:\n\"Les aseguro que no ha nacido ningún hombre más grande que Juan el Bautista; y sin embargo, el más pequeño en el Reino de los Cielos es más grande que él.\nDesde la época de Juan el Bautista hasta ahora, el Reino de los Cielos es combatido violentamente, y los violentos intentan arrebatarlo.\nPorque todos los Profetas, lo mismo que la Ley, han profetizado hasta Juan.\nY si ustedes quieren creerme, él es aquel Elías que debe volver.\n¡El que tenga oídos, que oiga!\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 41,13-20"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 145(144),1.9.10-11.12-13ab"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 11,11-15"
     }
    ]
   }
