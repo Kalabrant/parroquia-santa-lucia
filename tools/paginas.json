@@ -281,5 +281,11 @@
     "desc": "El grupo Virgen de la Luz de la Parroquia Santa Lucía: mujeres al servicio de la caridad, las ollas solidarias y la devoción mariana en El Empedrao.",
     "imagen": "intro-luz.webp",
     "seccion": "comunidad.html"
+  },
+  "lampara-viva.html": {
+    "titulo": "Lámpara viva: la vida de santa Lucía | Parroquia Santa Lucía",
+    "desc": "Descarga gratis «Lámpara viva», la vida de santa Lucía en novela (EPUB para Kindle) y en cómic (PDF). Para leer en casa, en familia o en la catequesis.",
+    "imagen": "lampara-viva/lampara-viva-og.webp",
+    "seccion": "nosotros.html"
   }
 }

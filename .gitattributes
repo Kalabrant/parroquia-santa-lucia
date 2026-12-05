@@ -1,5 +1,6 @@
 # Tratar archivos binarios como binarios (evita conversión de saltos de línea)
 *.pdf   binary
+*.epub  binary
 *.webp  binary
 *.jpg   binary
 *.jpeg  binary
