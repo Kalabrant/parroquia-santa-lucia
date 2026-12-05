@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-04",
-   "diaLiturgico": "Viernes de la 1a semana de Adviento",
-   "cita": "Evangelio según San Mateo 9,27-31.",
-   "texto": "Cuando Jesús se fue, lo siguieron dos ciegos, gritando: \"Ten piedad de nosotros, Hijo de David\".\nAl llegar a la casa, los ciegos se le acercaron y él les preguntó: \"¿Creen que yo puedo hacer lo que me piden?\". Ellos le respondieron: \"Sí, Señor\".\nJesús les tocó los ojos, diciendo: \"Que suceda como ustedes han creído\".\nY se les abrieron sus ojos. Entonces Jesús los conminó: \"¡Cuidado! Que nadie lo sepa\".\nPero ellos, apenas salieron, difundieron su fama por toda aquella región.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 29,17-24"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 27(26),1.4.13-14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 9,27-31"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-05",
    "diaLiturgico": "Sábado de la 1a semana de Adviento",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 11,11-15"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "diaLiturgico": "Viernes de la 2a semana de Adviento",
+   "cita": "Evangelio según San Mateo 11,16-19.",
+   "texto": "¿Con quién puedo comparar a esta generación? Se parece a esos muchachos que, sentados en la plaza, gritan a los otros:\n'¡Les tocamos la flauta, y ustedes no bailaron! ¡Entonamos cantos fúnebres, y no lloraron!'.\nPorque llegó Juan, que no come ni bebe, y ustedes dicen: '¡Ha perdido la cabeza!'.\nLlegó el Hijo del hombre, que come y bebe, y dicen: 'Es un glotón y un borracho, amigo de publicanos y pecadores'. Pero la Sabiduría ha quedado justificada por sus obras\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 48,17-19"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 1,1-2.3.4.6"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 11,16-19"
     }
    ]
   }
