@@ -170,3 +170,10 @@
 .lv-cabecera p { margin: 0; color: var(--texto-suave); }
 .lv-tras-visor { text-align: center; }
 .lv-tras-visor .lv-acciones { justify-content: center; margin-top: var(--e5); }
+
+/* Portada de la página de Lámpara viva: el mismo degradado azul del sitio
+   sobre la ilustración del cómic */
+.hero-lampara-viva {
+    background: linear-gradient(rgba(2, 62, 138, 0.62), rgba(0, 40, 100, 0.86)),
+                url('hero-lampara-viva.webp') center 12%/cover;
+}
