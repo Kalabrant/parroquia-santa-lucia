@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--#meta-->
     <title>Lámpara viva: la vida de santa Lucía | Parroquia Santa Lucía</title>
-    <meta name="description" content="Descarga gratis «Lámpara viva», la vida de santa Lucía en novela (EPUB para Kindle) y en cómic (PDF). Para leer en casa, en familia o en la catequesis.">
+    <meta name="description" content="Lee gratis «Lámpara viva», la vida de santa Lucía, en novela y en cómic: online en la web o para descargar en EPUB (Kindle) y PDF.">
     <link rel="canonical" href="https://parroquiasantalucia.org/lampara-viva.html">
     
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Parroquia Santa Lucía">
     <meta property="og:locale" content="es_VE">
     <meta property="og:title" content="Lámpara viva: la vida de santa Lucía | Parroquia Santa Lucía">
-    <meta property="og:description" content="Descarga gratis «Lámpara viva», la vida de santa Lucía en novela (EPUB para Kindle) y en cómic (PDF). Para leer en casa, en familia o en la catequesis.">
+    <meta property="og:description" content="Lee gratis «Lámpara viva», la vida de santa Lucía, en novela y en cómic: online en la web o para descargar en EPUB (Kindle) y PDF.">
     <meta property="og:url" content="https://parroquiasantalucia.org/lampara-viva.html">
     <meta property="og:image" content="https://parroquiasantalucia.org/lampara-viva/lampara-viva-og.webp">
     <meta name="twitter:card" content="summary_large_image">
@@ -115,10 +115,13 @@
 </nav>
 <!--/#migas-->
 
+<!-- Estilos propios de la sección: no tocan style.css -->
+<link rel="stylesheet" href="lampara-viva/lampara-viva.css?v=37">
+
 <header class="hero-interno">
     <div class="hero-content">
         <h1>Lámpara viva</h1>
-        <p>La vida de santa Lucía, en libro y en cómic. Gratis para leer en casa.</p>
+        <p>La vida de santa Lucía, en libro y en cómic. Léela gratis aquí mismo o descárgala.</p>
     </div>
 </header>
 
@@ -126,47 +129,52 @@
     <p class="entradilla entradilla-centrada">
         Una madre enferma, un viaje a la tumba de santa Águeda, una dote repartida entre los pobres
         y un juicio ante el gobernador de Siracusa. <em>Lámpara viva</em> cuenta la historia de nuestra
-        patrona siguiendo paso a paso las antiguas actas de su martirio. Descárgala sin coste y
-        compártela con tu familia.
+        patrona siguiendo paso a paso las antiguas actas de su martirio. Puedes leerla en la web,
+        sin registrarte, o descargarla para tu Kindle, tu móvil o para imprimir.
     </p>
 
-    <!-- Provisional: estilo en línea hasta confirmar la clase .descargas-lista en style.css -->
-    <div style="display:grid; gap:var(--e5); margin-top:var(--e7); max-width:820px; margin-inline:auto;">
+    <div class="descargas-lista">
 
-        <!-- Novela (EPUB) -->
-        <a class="has-visto-tarjeta" href="lampara-viva/lampara-viva.epub" download="Lampara-viva-La-vida-de-santa-Lucia.epub">
+        <!-- Novela -->
+        <article class="has-visto-tarjeta">
             <div class="hv-img">
                 <!-- [IMAGEN PENDIENTE: lampara-viva/portada-libro.webp] -->
                 <div style="display:flex;align-items:center;justify-content:center;height:100%;padding:1rem;text-align:center;font-size:0.8rem;color:var(--texto-suave);">[IMAGEN PENDIENTE: portada-libro.webp]</div>
             </div>
             <div class="hv-cuerpo">
-                <span class="oracion-etiqueta">Novela · EPUB · 1 MB</span>
+                <span class="oracion-etiqueta">Novela · 15 capítulos</span>
                 <h3>El libro</h3>
-                <p class="hv-desc">Quince capítulos, un prólogo y una nota histórica que separa lo que consta, lo que es tradición y lo que es invención literaria. Preparado para Kindle; se lee también en el móvil con cualquier lector de libros electrónicos.</p>
-                <span class="hv-cta">Descargar el libro &darr;</span>
+                <p class="hv-desc">Un prólogo, quince capítulos, un epílogo y una nota histórica que separa lo que consta, lo que es tradición y lo que es invención literaria. Se lee capítulo a capítulo y la web recuerda por dónde ibas.</p>
+                <div class="lv-acciones">
+                    <a class="lv-leer" href="lampara-viva/libro.html">Leer online &rarr;</a>
+                    <a class="btn-secundario" href="lampara-viva/lampara-viva.epub" download="Lampara-viva-La-vida-de-santa-Lucia.epub">Descargar EPUB · 1 MB</a>
+                </div>
             </div>
-        </a>
+        </article>
 
-        <!-- Cómic (PDF) -->
-        <a class="has-visto-tarjeta" href="lampara-viva/lampara-viva-comic.pdf" download="Lampara-viva-comic.pdf">
+        <!-- Cómic -->
+        <article class="has-visto-tarjeta">
             <div class="hv-img">
                 <!-- [IMAGEN PENDIENTE: lampara-viva/portada-comic.webp] -->
                 <div style="display:flex;align-items:center;justify-content:center;height:100%;padding:1rem;text-align:center;font-size:0.8rem;color:var(--texto-suave);">[IMAGEN PENDIENTE: portada-comic.webp]</div>
             </div>
             <div class="hv-cuerpo">
-                <span class="oracion-etiqueta">Cómic · PDF · 18 páginas · 7 MB</span>
+                <span class="oracion-etiqueta">Cómic · 18 páginas</span>
                 <h3>El cómic</h3>
-                <p class="hv-desc">La misma historia en viñetas a todo color, pensada para niños, jóvenes y para leer en familia. Se abre en cualquier móvil, tableta u ordenador, y se puede imprimir.</p>
-                <span class="hv-cta">Descargar el cómic &darr;</span>
+                <p class="hv-desc">La misma historia en viñetas a todo color, para niños, jóvenes y para leer en familia. Pasa las páginas como en un libro y amplía cualquier viñeta para leer los bocadillos.</p>
+                <div class="lv-acciones">
+                    <a class="lv-leer" href="lampara-viva/comic.html">Hojear el cómic &rarr;</a>
+                    <a class="btn-secundario" href="lampara-viva/lampara-viva-comic.pdf" download="Lampara-viva-comic.pdf">Descargar PDF · 7 MB</a>
+                </div>
             </div>
-        </a>
+        </article>
 
     </div>
 </section>
 
 <section class="bg-crema">
     <div class="contenedor">
-        <h2>Cómo leerlo</h2>
+        <h2>Si prefieres descargarlo</h2>
         <div class="accesos-rapidos">
 
             <a class="acceso" href="https://www.amazon.com/sendtokindle" target="_blank" rel="noopener noreferrer">

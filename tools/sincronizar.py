@@ -845,6 +845,11 @@ def main():
         total, escritas = voz_del_pastor.generar(cfg, paginas, nav_tpl, pie_tpl)
         print("La voz del pastor: {} entradas · {} páginas reescritas".format(total, escritas))
 
+        # Lámpara viva: el libro por capítulos y el visor del cómic
+        import lampara_viva
+        total, escritas = lampara_viva.generar(cfg, paginas, nav_tpl, pie_tpl)
+        print("Lámpara viva: {} páginas · {} reescritas".format(total, escritas))
+
     if errores:
         sys.exit(1)
 
