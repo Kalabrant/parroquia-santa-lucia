@@ -1,51 +1,7 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-07",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-05",
-   "diaLiturgico": "Sábado de la 1a semana de Adviento",
-   "cita": "Evangelio según San Mateo 9,35-38.10,1.6-8.",
-   "texto": "Jesús recorría todas las ciudades y los pueblos, enseñando en las sinagogas, proclamando la Buena Noticia del Reino y curando todas las enfermedades y dolencias.\nAl ver a la multitud, tuvo compasión, porque estaban fatigados y abatidos, como ovejas que no tienen pastor.\nEntonces dijo a sus discípulos: \"La cosecha es abundante, pero los trabajadores son pocos.\nRueguen al dueño de los sembrados que envíe trabajadores para la cosecha.\"\nJesús convocó a sus doce discípulos y les dio el poder de expulsar a los espíritus impuros y de curar cualquier enfermedad o dolencia.\n\"Vayan, en cambio, a las ovejas perdidas del pueblo de Israel.\nPor el camino, proclamen que el Reino de los Cielos está cerca.\nCuren a los enfermos, resuciten a los muertos, purifiquen a los leprosos, expulsen a los demonios. Ustedes han recibido gratuitamente, den también gratuitamente.\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 30,19-21.23-26"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 147(146),1-2.3-4.5-6"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 9,35-38.10,1.6-8"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-06",
-   "diaLiturgico": "2o domingo de Adviento",
-   "cita": "Evangelio según San Marcos 1,1-8.",
-   "texto": "Comienzo de la Buena Noticia de Jesús, Mesías, Hijo de Dios.\nComo está escrito en el libro del profeta Isaías: Mira, yo envío a mi mensajero delante de ti para prepararte el camino.\nUna voz grita en el desierto: Preparen el camino del Señor, allanen sus senderos,\nasí se presentó Juan el Bautista en el desierto, proclamando un bautismo de conversión para el perdón de los pecados.\nToda la gente de Judea y todos los habitantes de Jerusalén acudían a él, y se hacían bautizar en las aguas del Jordán, confesando sus pecados.\nJuan estaba vestido con una piel de camello y un cinturón de cuero, y se alimentaba con langostas y miel silvestre. Y predicaba, diciendo:\n\"Detrás de mí vendrá el que es más poderoso que yo, y yo ni siquiera soy digno de ponerme a sus pies para desatar la correa de sus sandalias.\nYo los he bautizado a ustedes con agua, pero él los bautizará con el Espíritu Santo\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 40,1-5.9-11"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 85(84),9ab-10.11-12.13-14"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Epístola I de San Pedro 3,8-14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Marcos 1,1-8"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-07",
    "diaLiturgico": "Lunes de la 2a semana de Adviento",
@@ -147,6 +103,50 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 11,16-19"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "diaLiturgico": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
+   "cita": "Evangelio según San Lucas 1,39-48.",
+   "texto": "María partió y fue sin demora a un pueblo de la montaña de Judá.\nEntró en la casa de Zacarías y saludó a Isabel.\nApenas esta oyó el saludo de María, el niño saltó de alegría en su seno, e Isabel, llena del Espíritu Santo,\nexclamó: \"¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!\n¿Quién soy yo, para que la madre de mi Señor venga a visitarme?\nApenas oí tu saludo, el niño saltó de alegría en mi seno.\nFeliz de ti por haber creído que se cumplirá lo que te fue anunciado de parte del Señor\".\nMaría dijo entonces: \"Mi alma canta la grandeza del Señor,\ny mi espíritu se estremece de gozo en Dios, mi Salvador,\nporque él miró con bondad la pequeñez de tu servidora.\nEn adelante todas las generaciones me llamarán feliz\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 7,10-14.8,10"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 67(66),2-3.5.7-8"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 1,39-48"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-13",
+   "diaLiturgico": "3er domingo de Adviento",
+   "cita": "Evangelio según San Juan 1,6-8.19-28.",
+   "texto": "Apareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nEste es el testimonio que dio Juan, cuando los judíos enviaron sacerdotes y levitas desde Jerusalén, para preguntarle: \"¿Quién eres tú?\".\nEl confesó y no lo ocultó, sino que dijo claramente: \"Yo no soy el Mesías\".\n\"¿Quién eres, entonces?\", le preguntaron: \"¿Eres Elías?\". Juan dijo: \"No\". \"¿Eres el Profeta?\". \"Tampoco\", respondió.\nEllos insistieron: \"¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?\".\nY él les dijo: \"Yo soy una voz que grita en el desierto: Allanen el camino del Señor, como dijo el profeta Isaías\".\nAlgunos de los enviados eran fariseos,\ny volvieron a preguntarle: \"¿Por qué bautizas, entonces, si tu no eres el Mesías, ni Elías, ni el Profeta?\".\nJuan respondió: \"Yo bautizo con agua, pero en medio de ustedes hay alguien al que ustedes no conocen:\nél viene después de mí, y yo no soy digno de desatar la correa de su sandalia\".\nTodo esto sucedió en Betania, al otro lado del Jordán, donde Juan bautizaba.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 61,1-2a.10-11"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Evangelio según San Lucas 1,46b-48.49-50.53-54"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Primera Carta de San Pablo a los Tesalonicenses 5,16-24"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,6-8.19-28"
     }
    ]
   }
