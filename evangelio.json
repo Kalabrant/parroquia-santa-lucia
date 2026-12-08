@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-07",
-   "diaLiturgico": "Lunes de la 2a semana de Adviento",
-   "cita": "Evangelio según San Lucas 5,17-26.",
-   "texto": "Un día, mientras Jesús enseñaba, había entre los presentes algunos fariseos y doctores de la Ley, llegados de todas las regiones de Galilea, de Judea y de Jerusalén. La fuerza del Señor le daba poder para curar.\nLlegaron entonces unas personas transportando a un paralítico sobre una camilla y buscaban el modo de entrar, para llevarlo ante Jesús.\nComo no sabían por dónde introducirlo a causa de la multitud, subieron a la terraza y, desde el techo, lo bajaron con su camilla en medio de la concurrencia y lo pusieron delante de Jesús.\nAl ver su fe, Jesús le dijo: \"Hombre, tus pecados te son perdonados\".\nLos escribas y los fariseos comenzaron a preguntarse: \"¿Quién es este que blasfema? ¿Quién puede perdonar los pecados, sino sólo Dios?\".\nPero Jesús, conociendo sus pensamientos, les dijo: \"¿Qué es lo que están pensando?\n¿Qué es más fácil decir: 'Tus pecados están perdonados', o 'Levántate y camina'?.\nPara que ustedes sepan que el Hijo del hombre tiene sobre la tierra el poder de perdonar los pecados -dijo al paralítico- yo te lo mando, levántate, toma tu camilla y vuelve a tu casa\".\nInmediatamente se levantó a la vista de todos, tomó su camilla y se fue a su casa alabando a Dios.\nTodos quedaron llenos de asombro y glorificaban a Dios, diciendo con gran temor: \"Hoy hemos visto cosas maravillosas\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 35,1-10"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 85(84),9ab-10.11-12.13-14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 5,17-26"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-08",
    "diaLiturgico": "La Inmaculada Concepción de la Virgen María",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Juan 1,6-8.19-28"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "diaLiturgico": "Lunes de la 3a semana de Adviento",
+   "cita": "Evangelio según San Mateo 21,23-27.",
+   "texto": "Jesús entró en el Templo y, mientras enseñaba, se le acercaron los sumos sacerdotes y los ancianos del pueblo, para decirle: \"¿Con qué autoridad haces estas cosas? ¿Y quién te ha dado esa autoridad?\".\nJesús les respondió: \"Yo también quiero hacerles una sola pregunta. Si me responden, les diré con qué autoridad hago estas cosas.\n¿De dónde venía el bautismo de Juan? ¿Del cielo o de los hombres?\". Ellos se hacían este razonamiento: \"Si respondemos: 'Del cielo', él nos dirá: 'Entonces, ¿por qué no creyeron en él?'.\nY si decimos: 'De los hombres', debemos temer a la multitud, porque todos consideran a Juan un profeta\".\nPor eso respondieron a Jesús: \"No sabemos\". El, por su parte, les respondió: \"Entonces yo tampoco les diré con qué autoridad hago esto\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de los Números 24,2-7.15-17a"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 25(24),4-5.6-7.8-9"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 21,23-27"
     }
    ]
   }
