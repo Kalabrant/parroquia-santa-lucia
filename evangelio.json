@@ -1,31 +1,7 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-08",
-   "diaLiturgico": "La Inmaculada Concepción de la Virgen María",
-   "cita": "Evangelio según San Lucas 1,26-38.",
-   "texto": "El Ángel Gabriel fue enviado por Dios a una ciudad de Galilea, llamada Nazaret,\na una virgen que estaba comprometida con un hombre perteneciente a la familia de David, llamado José. El nombre de la virgen era María.\nEl Ángel entró en su casa y la saludó, diciendo: \"¡Alégrate!, llena de gracia, el Señor está contigo\".\nAl oír estas palabras, ella quedó desconcertada y se preguntaba qué podía significar ese saludo.\nPero el Ángel le dijo: \"No temas, María, porque Dios te ha favorecido.\nConcebirás y darás a luz un hijo, y le pondrás por nombre Jesús;\nél será grande y será llamado Hijo del Altísimo. El Señor Dios le dará el trono de David, su padre,\nreinará sobre la casa de Jacob para siempre y su reino no tendrá fin\".\nMaría dijo al Ángel: \"¿Cómo puede ser eso, si yo no tengo relaciones con ningún hombre?\".\nEl Ángel le respondió: \"El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra. Por eso el niño será Santo y será llamado Hijo de Dios.\nTambién tu parienta Isabel concibió un hijo a pesar de su vejez, y la que era considerada estéril, ya se encuentra en su sexto mes,\nporque no hay nada imposible para Dios\".\nMaría dijo entonces: \"Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho\". Y el Ángel se alejó.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Génesis 3,9-15.20"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 98(97),1.2-3.4"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Carta de San Pablo a los Efesios 1,3-6.11-12"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 1,26-38"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-09",
    "diaLiturgico": "Miércoles de la 2a semana de Adviento",
@@ -147,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 21,23-27"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "diaLiturgico": "Martes de la 3a semana de Adviento",
+   "cita": "Evangelio según San Mateo 21,28-32.",
+   "texto": "Jesús dijo a los sumos sacerdotes y a los ancianos del pueblo:\n\"¿Qué les parece? Un hombre tenía dos hijos y, dirigiéndose al primero, le dijo: 'Hijo, quiero que hoy vayas a trabajar a mi viña'.\nEl respondió: 'No quiero'. Pero después se arrepintió y fue.\nDirigiéndose al segundo, le dijo lo mismo y este le respondió: 'Voy, Señor', pero no fue.\n¿Cuál de los dos cumplió la voluntad de su padre?\". \"El primero\", le respondieron. Jesús les dijo: \"Les aseguro que los publicanos y las prostitutas llegan antes que ustedes al Reino de Dios.\nEn efecto, Juan vino a ustedes por el camino de la justicia y no creyeron en él; en cambio, los publicanos y las prostitutas creyeron en él. Pero ustedes, ni siquiera al ver este ejemplo, se han arrepentido ni han creído en él\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Sofonías 3,1-2.9-13"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 34(33),2-3.6-7.17-18.19.23"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 21,28-32"
     }
    ]
   }
