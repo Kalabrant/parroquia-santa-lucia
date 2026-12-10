@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-09",
-   "diaLiturgico": "Miércoles de la 2a semana de Adviento",
-   "cita": "Evangelio según San Mateo 11,28-30.",
-   "texto": "Jesús tomó la palabra y dijo:\n\"Vengan a mí todos los que están afligidos y agobiados, y yo los aliviaré.\nCarguen sobre ustedes mi yugo y aprendan de mí, porque soy paciente y humilde de corazón, y así encontrarán alivio.\nPorque mi yugo es suave y mi carga liviana.\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 40,25-31"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 103(102),1-2.3-4.8.10"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 11,28-30"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-10",
    "diaLiturgico": "Jueves de la 2a semana de Adviento",
@@ -143,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 21,28-32"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "diaLiturgico": "Miércoles de la 3a semana de Adviento",
+   "cita": "Evangelio según San Lucas 7,19-23.",
+   "texto": "los envió a decir al Señor: \"¿Eres tú el que ha de venir o debemos esperar a otro?\".\nCuando se presentaron ante él, le dijeron: \"Juan el Bautista nos envía a preguntarte: '¿Eres tú el que ha de venir o debemos esperar a otro?'\".\nEn esa ocasión, Jesús curó mucha gente de sus enfermedades, de sus dolencias y de los malos espíritus, y devolvió la vista a muchos ciegos.\nEntonces respondió a los enviados: \"Vayan a contar a Juan lo que han visto y oído: los ciegos ven, los paralíticos caminan, los leprosos son purificados y los sordos oyen, los muertos resucitan, la Buena Noticia es anunciada a los pobres.\n¡Y feliz aquel para quien yo no sea motivo de tropiezo!\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 45,6b-8.18.21b-25"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 85(84),9ab-10.11-12.13-14"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 7,19-23"
     }
    ]
   }
