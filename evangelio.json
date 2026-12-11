@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-10",
-   "diaLiturgico": "Jueves de la 2a semana de Adviento",
-   "cita": "Evangelio según San Mateo 11,11-15.",
-   "texto": "Jesús dijo a la multitud:\n\"Les aseguro que no ha nacido ningún hombre más grande que Juan el Bautista; y sin embargo, el más pequeño en el Reino de los Cielos es más grande que él.\nDesde la época de Juan el Bautista hasta ahora, el Reino de los Cielos es combatido violentamente, y los violentos intentan arrebatarlo.\nPorque todos los Profetas, lo mismo que la Ley, han profetizado hasta Juan.\nY si ustedes quieren creerme, él es aquel Elías que debe volver.\n¡El que tenga oídos, que oiga!\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 41,13-20"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 145(144),1.9.10-11.12-13ab"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 11,11-15"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-11",
    "diaLiturgico": "Viernes de la 2a semana de Adviento",
@@ -143,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 7,19-23"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
+   "cita": "Evangelio según San Mateo 1,1-17.",
+   "texto": "Genealogía de Jesucristo, hijo de David, hijo de Abraham:\nAbraham fue padre de Isaac; Isaac, padre de Jacob; Jacob, padre de Judá y de sus hermanos.\nJudá fue padre de Fares y de Zará, y la madre de estos fue Tamar. Fares fue padre de Esrón;\nEsrón, padre de Arám; Arám, padre de Aminadab; Aminadab, padre de Naasón; Naasón, padre de Salmón.\nSalmón fue padre de Booz, y la madre de este fue Rahab. Booz fue padre de Obed, y la madre de este fue Rut. Obed fue padre de Jesé;\nJesé, padre del rey David. David fue padre de Salomón, y la madre de este fue la que había sido mujer de Urías.\nSalomón fue padre de Roboám; Roboám, padre de Abías; Abías, padre de Asá;\nAsá, padre de Josafat; Josafat, padre de Jorám; Jorám, padre de Ozías.\nOzías fue padre de Joatám; Joatám, padre de Acaz; Acaz, padre de Ezequías;\nEzequías, padre de Manasés. Manasés fue padre de Amón; Amón, padre de Josías;\nJosías, padre de Jeconías y de sus hermanos, durante el destierro en Babilonia.\nDespués del destierro en Babilonia: Jeconías fue padre de Salatiel; Salatiel, padre de Zorobabel;\nZorobabel, padre de Abiud; Abiud, padre de Eliacím; Eliacím, padre de Azor.\nAzor fue padre de Sadoc; Sadoc, padre de Aquím; Aquím, padre de Eliud;\nEliud, padre de Eleazar; Eleazar, padre de Matán; Matán, padre de Jacob.\nJacob fue padre de José, el esposo de María, de la cual nació Jesús, que es llamado Cristo.\nEl total de las generaciones es, por lo tanto: desde Abraham hasta David, catorce generaciones; desde David hasta el destierro en Babilonia, catorce generaciones; desde el destierro en Babilonia hasta Cristo, catorce generaciones.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Génesis 49,2.8-10"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 72(71),2.3-4ab.7-8.17"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 1,1-17"
     }
    ]
   }
