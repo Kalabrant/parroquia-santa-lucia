@@ -20,6 +20,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import date, timedelta
@@ -32,6 +33,8 @@ BASE = "https://feed.evangelizo.org/v2/reader.php"
 IDIOMA = "SP"
 DIAS_POR_DELANTE = 7
 TIEMPO_ESPERA = 25
+REINTENTOS = 3          # el feed a veces da 502 durante unos minutos
+PAUSA_REINTENTO = 20    # segundos entre intentos (se va duplicando)
 
 
 def pedir(dia, tipo, contenido=None):
@@ -43,8 +46,18 @@ def pedir(dia, tipo, contenido=None):
     peticion = urllib.request.Request(url, headers={
         "User-Agent": "ParroquiaSantaLucia/1.0 (+https://parroquiasantalucia.org)"
     })
-    with urllib.request.urlopen(peticion, timeout=TIEMPO_ESPERA) as r:
-        return r.read().decode("utf-8", errors="replace").strip()
+    for intento in range(1, REINTENTOS + 1):
+        try:
+            with urllib.request.urlopen(peticion, timeout=TIEMPO_ESPERA) as r:
+                return r.read().decode("utf-8", errors="replace").strip()
+        except urllib.error.HTTPError as e:
+            # 4xx no se arregla reintentando; 5xx (502, 503...) suele ser pasajero.
+            if e.code < 500 or intento == REINTENTOS:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if intento == REINTENTOS:
+                raise
+        time.sleep(PAUSA_REINTENTO * 2 ** (intento - 1))
 
 
 def limpiar(texto):
@@ -113,6 +126,16 @@ def obtener_citas(dia, cita_evangelio):
     return lecturas
 
 
+def quedan_dias(hoy, cuantos):
+    """¿El evangelio.json actual trae hoy y los días siguientes?"""
+    try:
+        datos = json.loads(DESTINO.read_text(encoding="utf-8"))
+        fechas = {d.get("fecha") for d in datos.get("dias", [])}
+    except (OSError, ValueError):
+        return False
+    return all((hoy + timedelta(days=i)).isoformat() in fechas for i in range(cuantos))
+
+
 def main():
     try:
         sys.stdout.reconfigure(encoding="utf-8")
@@ -134,6 +157,11 @@ def main():
         # Mejor dejar el archivo viejo que machacarlo con uno vacío:
         # la web seguirá mostrando el último Evangelio que sí se descargó.
         print("\nNo se pudo descargar ningún día. Se conserva el evangelio.json anterior.")
+        # Solo se marca como fallo si la web se queda sin el Evangelio de
+        # hoy o de mañana; si aún hay margen, mañana se vuelve a intentar.
+        if quedan_dias(hoy, 2):
+            print("Aún hay margen en el archivo anterior; se reintentará mañana.")
+            return 0
         return 1
 
     salida = {
