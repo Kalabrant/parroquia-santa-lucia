@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-11",
-   "diaLiturgico": "Viernes de la 2a semana de Adviento",
-   "cita": "Evangelio según San Mateo 11,16-19.",
-   "texto": "¿Con quién puedo comparar a esta generación? Se parece a esos muchachos que, sentados en la plaza, gritan a los otros:\n'¡Les tocamos la flauta, y ustedes no bailaron! ¡Entonamos cantos fúnebres, y no lloraron!'.\nPorque llegó Juan, que no come ni bebe, y ustedes dicen: '¡Ha perdido la cabeza!'.\nLlegó el Hijo del hombre, que come y bebe, y dicen: 'Es un glotón y un borracho, amigo de publicanos y pecadores'. Pero la Sabiduría ha quedado justificada por sus obras\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 48,17-19"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 1,1-2.3.4.6"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 11,16-19"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-12",
    "diaLiturgico": "Nuestra Señora de Guadalupe, Patrona de América y Filipinas",
@@ -143,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 1,1-17"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (18 dic.)",
+   "cita": "Evangelio según San Mateo 1,18-24.",
+   "texto": "Este fue el origen de Jesucristo:\nMaría, su madre, estaba comprometida con José y, cuando todavía no habían vivido juntos, concibió un hijo por obra del Espíritu Santo.\nJosé, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto.\nMientras pensaba en esto, el Angel del Señor se le apareció en sueños y le dijo: \"José, hijo de David, no temas recibir a María, tu esposa, porque lo que ha sido engendrado en ella proviene del Espíritu Santo.\nElla dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados\".\nTodo esto sucedió para que se cumpliera lo que el Señor había anunciado por el Profeta:\nLa Virgen concebirá y dará a luz un hijo a quien pondrán el nombre de Emanuel, que traducido significa: \"Dios con nosotros\".\nAl despertar, José hizo lo que el Angel del Señor le había ordenado: llevó a María a su casa,\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Jeremías 23,5-8"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 72(71),2.12-13.18-19"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 1,18-24"
     }
    ]
   }
