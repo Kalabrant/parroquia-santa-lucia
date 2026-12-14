@@ -1,31 +1,7 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-13",
-   "diaLiturgico": "3er domingo de Adviento",
-   "cita": "Evangelio según San Juan 1,6-8.19-28.",
-   "texto": "Apareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nEste es el testimonio que dio Juan, cuando los judíos enviaron sacerdotes y levitas desde Jerusalén, para preguntarle: \"¿Quién eres tú?\".\nEl confesó y no lo ocultó, sino que dijo claramente: \"Yo no soy el Mesías\".\n\"¿Quién eres, entonces?\", le preguntaron: \"¿Eres Elías?\". Juan dijo: \"No\". \"¿Eres el Profeta?\". \"Tampoco\", respondió.\nEllos insistieron: \"¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?\".\nY él les dijo: \"Yo soy una voz que grita en el desierto: Allanen el camino del Señor, como dijo el profeta Isaías\".\nAlgunos de los enviados eran fariseos,\ny volvieron a preguntarle: \"¿Por qué bautizas, entonces, si tu no eres el Mesías, ni Elías, ni el Profeta?\".\nJuan respondió: \"Yo bautizo con agua, pero en medio de ustedes hay alguien al que ustedes no conocen:\nél viene después de mí, y yo no soy digno de desatar la correa de su sandalia\".\nTodo esto sucedió en Betania, al otro lado del Jordán, donde Juan bautizaba.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 61,1-2a.10-11"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Evangelio según San Lucas 1,46b-48.49-50.53-54"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Primera Carta de San Pablo a los Tesalonicenses 5,16-24"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Juan 1,6-8.19-28"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-14",
    "diaLiturgico": "Lunes de la 3a semana de Adviento",
@@ -143,6 +119,30 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 1,5-25"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "diaLiturgico": "4o domingo de Adviento",
+   "cita": "Evangelio según San Lucas 1,26-38.",
+   "texto": "El Ángel Gabriel fue enviado por Dios a una ciudad de Galilea, llamada Nazaret,\na una virgen que estaba comprometida con un hombre perteneciente a la familia de David, llamado José. El nombre de la virgen era María.\nEl Ángel entró en su casa y la saludó, diciendo: \"¡Alégrate!, llena de gracia, el Señor está contigo\".\nAl oír estas palabras, ella quedó desconcertada y se preguntaba qué podía significar ese saludo.\nPero el Ángel le dijo: \"No temas, María, porque Dios te ha favorecido.\nConcebirás y darás a luz un hijo, y le pondrás por nombre Jesús;\nél será grande y será llamado Hijo del Altísimo. El Señor Dios le dará el trono de David, su padre,\nreinará sobre la casa de Jacob para siempre y su reino no tendrá fin\".\nMaría dijo al Ángel: \"¿Cómo puede ser eso, si yo no tengo relaciones con ningún hombre?\".\nEl Ángel le respondió: \"El Espíritu Santo descenderá sobre ti y el poder del Altísimo te cubrirá con su sombra. Por eso el niño será Santo y será llamado Hijo de Dios.\nTambién tu parienta Isabel concibió un hijo a pesar de su vejez, y la que era considerada estéril, ya se encuentra en su sexto mes,\nporque no hay nada imposible para Dios\".\nMaría dijo entonces: \"Yo soy la servidora del Señor, que se cumpla en mí lo que has dicho\". Y el Ángel se alejó.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Segundo Libro de Samuel 7,1-5.8b-12.14a.16"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 89(88),2-3.4-5.27.29"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Carta de San Pablo a los Romanos 16,25-27"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 1,26-38"
     }
    ]
   }
