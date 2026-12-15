@@ -198,12 +198,16 @@ def pagina_entrada(cfg, paginas, nav_tpl, pie_tpl, e, anterior, siguiente):
             ancho, alto = map(int, dimensiones)
             atributos = 'width="{}" height="{}" style="aspect-ratio: {} / {}"'.format(
                 ancho, alto, ancho, alto)
-        pie_imagen = e.get("pie_imagen", "Ilustración en acuarela creada con inteligencia artificial.")
+        # Sin pie por defecto: las acuarelas no son fotos realistas y Rafael
+        # no quiere el aviso de IA. Solo sale pie si la ficha trae «pie_imagen».
+        pie_imagen = e.get("pie_imagen", "")
+        pie_figura = ('            <figcaption>{}</figcaption>\n'.format(esc(pie_imagen))
+               if pie_imagen else "")
         figura = (
             '<figure class="voz-imagen">\n'
             '            <img src="../{}" alt="{}" {} fetchpriority="high">\n'
-            '            <figcaption>{}</figcaption>\n'
-            '        </figure>'.format(esc(e["imagen"]), esc(e.get("alt", "")), atributos, esc(pie_imagen))
+            '{}'
+            '        </figure>'.format(esc(e["imagen"]), esc(e.get("alt", "")), atributos, pie_figura)
         )
 
     vecinas = []
