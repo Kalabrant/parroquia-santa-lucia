@@ -7,13 +7,13 @@ fotogramas que usa js/lucia.js.
     py tools/sprite_lucia.py tools/lucia-dibujo.webp
     py tools/sprite_lucia.py tools/lucia-dibujo.webp --rejilla 4x3 --lado 192
 
-La lámina es la del generador de imágenes: fondo magenta y las poses en
-rejilla (por defecto 4 columnas × 3 filas). Escribe lucia-sprite.webp en la
+La lámina es la del generador de imágenes: fondo transparente o magenta y
+las poses en rejilla (por defecto 4 columnas × 3 filas). Escribe lucia-sprite.webp en la
 raíz: una tira de LADO·n × LADO px, en el mismo orden en que se lee la lámina.
 js/lucia.js decide qué número de pose corresponde a cada estado.
 
 Se ejecuta una vez, a mano, cuando cambia el dibujo. Solo necesita Pillow.
-  1. quita el magenta también en mezclas (bordes y huecos del encaje), de modo
+  1. si la lámina no trae transparencia, quita el magenta también en mezclas (bordes y huecos del encaje), de modo
      que no queden halos rosas sobre fondo claro ni oscuro;
   2. corta cada celda de la rejilla y busca la figura dentro;
   3. reduce todas con la misma escala, apoyadas abajo y centradas por su
@@ -102,14 +102,26 @@ def main():
     im = Image.open(args[0])
     w, h = im.size
     print("lámina: {}×{} · rejilla {}×{}".format(w, h, cols, filas))
-    limpia = quitar_fondo(im)
+    im = im.convert("RGBA")
+    borde = [im.getpixel((x, y)) for x in range(0, w, 8) for y in (0, h - 1)] + \
+            [im.getpixel((x, y)) for y in range(0, h, 8) for x in (0, w - 1)]
+    if sum(1 for p in borde if p[3] < 128) > len(borde) // 2:
+        print("fondo: transparencia de la imagen")
+        corte = 60   # el recorte deja motas semitransparentes cerca de las figuras
+        # fuera las motas casi invisibles que deja el recorte
+        limpia = im.copy()
+        limpia.putalpha(im.getchannel("A").point(lambda v: 0 if v < 12 else v))
+    else:
+        print("fondo: magenta (se quita y se desmezcla)")
+        corte = 30
+        limpia = quitar_fondo(im)
 
     piezas = []
     for fy in range(filas):
         for fx in range(cols):
             caja = (fx * w // cols, fy * h // filas, (fx + 1) * w // cols, (fy + 1) * h // filas)
             celda = limpia.crop(caja)
-            bbox = celda.getchannel("A").point(lambda v: 255 if v > 30 else 0).getbbox()
+            bbox = celda.getchannel("A").point(lambda v: 255 if v > corte else 0).getbbox()
             if not bbox:
                 sys.exit("La celda {} está vacía: revisa la rejilla.".format(len(piezas) + 1))
             pieza = celda.crop(bbox)
