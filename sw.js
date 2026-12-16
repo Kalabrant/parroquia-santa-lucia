@@ -11,7 +11,7 @@
    antigua y se descarga todo de nuevo.
    ============================================================ */
 
-const VERSION = 'v39';
+const VERSION = 'v40';
 const CACHE = 'santa-lucia-' + VERSION;
 
 /* Lo imprescindible para que la web arranque sin conexión */
@@ -29,7 +29,7 @@ const ESENCIALES = [
     './js/lucia.js',
     './js/lucia-nucleo.js',
     './js/lucia-datos.js',
-    './lucia-sprite.png',
+    './lucia-sprite.webp',
     './js/agenda-datos.js',
     './favicon.svg',
     './icon-192.png',

@@ -36,7 +36,7 @@ py tools/sincronizar.py --revisar
 | `optimizar_imagenes.py` | Reduce el peso de las fotos nuevas. |
 | `actualizar_evangelio.py` | Descarga el Evangelio del día (lo ejecuta GitHub solo). |
 | `lucia.json` | Lo que dice la avatar de Santa Lucía (ver abajo). |
-| `sprite_lucia.py` | Convierte el dibujo de la avatar en `lucia-sprite.png`. |
+| `sprite_lucia.py` | Convierte la lámina de poses de la avatar en `lucia-sprite.webp`. |
 | `planificacion_pdf.py` | Genera el PDF de la Planificación Pastoral que se descarga desde la agenda. |
 
 ---
@@ -131,10 +131,11 @@ Habla como guía de la web, nunca como si la santa hablara desde el cielo.
 El párroco debe dar el visto bueno a los textos antes de publicar.
 
 Si cambia el dibujo, se rehace la tira de fotogramas desde la imagen del
-generador (fondo magenta, 2×2 poses):
+generador (fondo magenta, 12 poses en rejilla de 4 columnas × 3 filas). El
+orden de las poses importa: js/lucia.js las nombra por su número (objeto `P`).
 
 ```bash
-py tools/sprite_lucia.py tools/lucia-dibujo.webp --poses 4
+py tools/sprite_lucia.py tools/lucia-dibujo.webp
 ```
 
 ### Subir fotos nuevas

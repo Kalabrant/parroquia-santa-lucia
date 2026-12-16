@@ -2960,20 +2960,17 @@ html.video-capa-abierta, html.video-capa-abierta body { overflow: hidden; }
 
 /* ==========================================================================
    AVATAR DE SANTA LUCÍA
-   Figura pixelada que ayuda a encontrar lo que se busca (js/lucia.js).
+   Figura ilustrada que ayuda a encontrar lo que se busca (js/lucia.js).
+   La tira lucia-sprite.webp tiene --n poses cuadradas; --f elige la pose.
    Tres capas para que no se mezclen las transformaciones:
    .lucia-flip (volteo, sin transición) › .lucia-face (inclinación suave)
    › .lucia-mood (animaciones por estado). Los saltos van en .lucia-fig.
-
-   Nitidez: la respiración y el salto NO usan transform. Un scale() o un
-   translate() animados hacen que el navegador remuestree la imagen con
-   suavizado y el pixel art se ve borroso. Se animan el tamaño del dibujo
-   (--respira, que salta de 0 a 1 sin pasos intermedios) y la propiedad top,
-   que se repintan respetando image-rendering: pixelated. js/lucia.js ajusta
-   --lado para que cada píxel del dibujo ocupe píxeles de pantalla enteros.
+   La respiración (--respira, de 0 a 1 sin pasos intermedios) cambia el
+   tamaño del dibujo y el salto anima top. js/lucia.js fija --lado:
+   128 px en escritorio y 96 px en móvil.
    ========================================================================== */
 .lucia-dock {
-    --lado: 128px; --n: 4; --f: 0;
+    --lado: 128px; --n: 12; --f: 3;
     position: fixed; z-index: 250; right: 16px; bottom: 16px;
     display: flex; flex-direction: column; align-items: center;
     font-family: var(--fuente-texto);
@@ -3000,7 +2997,6 @@ body.buscador-abierto .lucia-dock, body.menu-abierto .lucia-dock { display: none
     background: var(--sprite) no-repeat;
     background-size: calc(var(--n) * 100%) 100%;
     background-position: calc(var(--f) * 100% / max(var(--n) - 1, 1)) 0;
-    image-rendering: pixelated;
 }
 /* El brillo cálido de la lámpara, detrás de la figura */
 .lucia-luz {
@@ -3045,9 +3041,9 @@ body.buscador-abierto .lucia-dock, body.menu-abierto .lucia-dock { display: none
     box-shadow: var(--sombra-m); cursor: pointer;
 }
 .lucia-mini span {
-    display: block; width: 32px; height: 32px;
-    background: var(--sprite) no-repeat 0 0; background-size: calc(var(--n) * 32px) 32px;
-    image-rendering: pixelated;
+    display: block; width: 40px; height: 40px;
+    /* pose 3 de la tira: quieta con el cuenco */
+    background: var(--sprite) no-repeat -120px 0; background-size: calc(var(--n) * 40px) 40px;
 }
 .lucia-plegada .lucia-fig, .lucia-plegada .lucia-botones, .lucia-plegada .lucia-bocadillo { display: none; }
 .lucia-plegada .lucia-mini { display: grid; }

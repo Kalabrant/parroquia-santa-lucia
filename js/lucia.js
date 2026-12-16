@@ -18,7 +18,8 @@
     var quieto = mq('(prefers-reduced-motion: reduce)');
     var est = leer() || {}, pos = { r: est.r || 16, b: est.b || 16 };
     var silencio = !!est.silencio, plegada = mq('(max-width: 640px)') || !!est.plegada;
-    var D = null, n = 1, abierto = false, hover = false, saluda = 0, senala = false, orando = false, parpadeo = false;
+    var D = null, n = 1, abierto = false, hover = false, saluda = 0, senala = false, orando = false, alterna = false;
+    var gesto = null, gestoHasta = 0, buscando = false;
     var pila = [], ultimoMov = Date.now(), ultimoClic = 0, latidos = 0, cargando = null, retener = false, tCons;
     // Caracas está en UTC−4 todo el año
     var fiesta = new Date(Date.now() - 144e5).toISOString().slice(5, 10) === '12-13';
@@ -53,19 +54,27 @@
     var fig = $('.lucia-fig'), flip = $('.lucia-flip'), face = $('.lucia-face'),
         boc = $('.lucia-bocadillo'), cuerpo = $('.lucia-cuerpo'), bSil = $('[data-b="silencio"]');
 
-    /* Fotogramas: ancho de la imagen ÷ 64 (1, 2 o 4) */
+    /* Fotogramas cuadrados: n = ancho ÷ alto de la tira (tools/sprite_lucia.py) */
     var img = new Image();
-    img.onload = function () { n = Math.max(1, Math.floor(img.naturalWidth / 64)); dock.style.setProperty('--n', n); pintar(); };
-    img.src = raiz + 'lucia-sprite.png' + v;
+    img.onload = function () { n = Math.max(1, Math.round(img.naturalWidth / img.naturalHeight)); dock.style.setProperty('--n', n); pintar(); };
+    img.src = raiz + 'lucia-sprite.webp' + v;
     dock.style.setProperty('--sprite', 'url("' + img.src + '")');
 
-    /* 0 quieta · 1 ojos cerrados · 2 saluda · 3 señala */
+    /* Poses de la lámina, en orden de lectura (tools/lucia-dibujo.webp) */
+    var P = { palma: 0, saluda: 1, bienvenida: 2, quieta: 3, piensa: 4, senala: 5,
+              presenta: 6, libro: 7, ora: 8, alegria: 9, pena: 10, reposo: 11 };
     function pintar() {
-        var sal = hover || saluda > Date.now(), f = orando ? 1 : senala ? 3 : sal ? 2 : parpadeo ? 1 : 0;
+        var ahora = Date.now(), sal = hover || saluda > ahora;
+        if (gesto && gestoHasta && gestoHasta <= ahora) gesto = null;
+        var p = orando ? 'ora' : buscando ? 'piensa' : sal ? 'saluda' : gesto ? gesto : senala ? 'senala'
+            : alterna ? (fiesta ? 'alegria' : 'palma') : 'quieta';
+        var f = P[p];
         dock.style.setProperty('--f', f < n ? f : 0);
         dock.classList.toggle('lucia-orando', orando);
         dock.classList.toggle('lucia-saluda', sal);
     }
+    /* Pose durante un rato (ms) o, sin tiempo, hasta que cambie la vista */
+    function poner(p, ms) { gesto = p; gestoHasta = ms ? Date.now() + ms : 0; pintar(); if (ms) setTimeout(pintar, ms + 50); }
     function saludar() { saluda = Date.now() + 1200; pintar(); setTimeout(pintar, 1250); }
     function salto() {
         if (quieto) return;
@@ -84,9 +93,7 @@
     function ancho() { return doc.documentElement.clientWidth || innerWidth; }   // sin la barra de desplazamiento
     function alto() { return doc.documentElement.clientHeight || innerHeight; }
     function aplicarPos() {
-        // Cada píxel del dibujo ocupa un número entero de píxeles de pantalla (×2, móvil ×1,5): si no, borroso
-        var r = W.devicePixelRatio || 1;
-        dock.style.setProperty('--lado', Math.max(1, Math.round((mq('(max-width: 640px)') ? 1.5 : 2) * r)) * 64 / r + 'px');
+        dock.style.setProperty('--lado', mq('(max-width: 640px)') ? '96px' : '128px');
         var w = dock.offsetWidth || 130, h = dock.offsetHeight || 170;
         pos.r = Math.max(4, Math.min(ancho() - w - 4, pos.r));
         pos.b = Math.max(4, Math.min(alto() - h - 4, pos.b));
@@ -126,14 +133,15 @@
 
     /* ── Bocadillo (el HTML lo construye lucia-nucleo.js) ── */
     function vistaInicio() {
-        pila = []; senala = false;
+        pila = []; senala = false; gesto = null;
         cuerpo.innerHTML = L.htmlInicio(pag);
         pintar();
     }
     function vista(r) {
         var v = L.htmlVista(r, raiz);
         cuerpo.innerHTML = v.html;
-        senala = v.senala;
+        senala = v.senala; buscando = false;
+        gesto = r.tipo === 'nada' ? 'pena' : r.consejo ? 'libro' : r.resultados ? 'presenta' : null; gestoHasta = 0;
         pintar(); colocar();
     }
     function ir(r) {
@@ -149,13 +157,13 @@
     function abrir(conTeclado) {
         return cargarDatos().then(function () {
             clearTimeout(tCons); retener = true;
-            mostrar(); vistaInicio(); colocar();
+            mostrar(); vistaInicio(); poner('bienvenida', 1800); colocar();
             if (conTeclado) cuerpo.querySelector('input').focus();
         });
     }
     function cerrar() {
         if (!abierto) return;
-        abierto = false; boc.hidden = true; senala = false; clearTimeout(tCons);
+        abierto = false; boc.hidden = true; senala = false; gesto = null; buscando = false; clearTimeout(tCons);
         fig.setAttribute('aria-expanded', 'false'); pintar();
     }
 
@@ -192,7 +200,8 @@
         var q = e.target.querySelector('input').value.trim();
         if (!q) return;
         cuerpo.innerHTML = '<p>Buscando…</p>';
-        L.resolver(q).then(ir);
+        buscando = true; pintar();
+        L.resolver(q).then(ir, function () { buscando = false; pintar(); });
     });
 
     /* ── Botonera ── */
@@ -274,17 +283,17 @@
     fig.addEventListener('pointercancel', function () { arr = null; dock.classList.remove('lucia-arrastra'); });
     W.addEventListener('resize', aplicarPos);
 
-    /* Oración tras 60 s quieto; parpadeo con ritmo fijo, sin azar */
+    /* Oración tras 60 s quieto; cambio de pose en reposo con ritmo fijo, sin azar */
     setInterval(function () {
         latidos++;
         if (!orando && !abierto && Date.now() - ultimoMov > 60000) { orando = true; pintar(); }
         if ((orando && latidos % 4 === 0) || (fiesta && latidos % 6 === 0)) chispa();
     }, 1000);
-    var RITMO = [3200, 4700, 3900, 5600, 3400, 4300, 5100], ip = 0;
-    (function parpadear() {
+    var RITMO = [9000, 12000, 10500, 14000], ip = 0;
+    (function alternar() {
         setTimeout(function () {
-            parpadeo = true; pintar();
-            setTimeout(function () { parpadeo = false; pintar(); parpadear(); }, 150);
+            alterna = true; pintar();
+            setTimeout(function () { alterna = false; pintar(); alternar(); }, 3500);
         }, RITMO[ip++ % RITMO.length]);
     })();
 
