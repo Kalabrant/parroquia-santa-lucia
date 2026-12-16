@@ -9,7 +9,8 @@ fotogramas que usa js/lucia.js.
 
 La lámina es la del generador de imágenes: fondo transparente o magenta y
 las poses en rejilla (por defecto 4 columnas × 3 filas). Escribe lucia-sprite.webp en la
-raíz: una tira de LADO·n × LADO px, en el mismo orden en que se lee la lámina.
+raíz: una tira de LADO·n × LADO px, en el mismo orden en que se lee la lámina,
+más la pose de parpadeo (tools/lucia-parpadeo.webp) al final si existe.
 js/lucia.js decide qué número de pose corresponde a cada estado.
 
 Se ejecuta una vez, a mano, cuando cambia el dibujo. Solo necesita Pillow.
@@ -27,6 +28,9 @@ from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "lucia-sprite.webp"
+# Pose extra «ojos cerrados» de la pose 4 (quieta), retocada a mano: misma
+# celda de la lámina con los ojos cerrados. Si existe, va al final de la tira.
+PARPADEO = RAIZ / "tools" / "lucia-parpadeo.webp"
 
 FONDO = (249, 4, 249)  # magenta del generador
 UMBRAL = 40            # «magentidad» por debajo de la cual el píxel es figura
@@ -116,16 +120,21 @@ def main():
         corte = 30
         limpia = quitar_fondo(im)
 
+    celdas = [limpia.crop((fx * w // cols, fy * h // filas, (fx + 1) * w // cols, (fy + 1) * h // filas))
+              for fy in range(filas) for fx in range(cols)]
+    if PARPADEO.exists():
+        extra = Image.open(PARPADEO).convert("RGBA")
+        extra.putalpha(extra.getchannel("A").point(lambda v: 0 if v < 12 else v))
+        celdas.append(extra)
+        print("parpadeo: {} (pose {})".format(PARPADEO.name, len(celdas) - 1))
+
     piezas = []
-    for fy in range(filas):
-        for fx in range(cols):
-            caja = (fx * w // cols, fy * h // filas, (fx + 1) * w // cols, (fy + 1) * h // filas)
-            celda = limpia.crop(caja)
-            bbox = celda.getchannel("A").point(lambda v: 255 if v > corte else 0).getbbox()
-            if not bbox:
-                sys.exit("La celda {} está vacía: revisa la rejilla.".format(len(piezas) + 1))
-            pieza = celda.crop(bbox)
-            piezas.append((pieza, centro_x(pieza)))
+    for celda in celdas:
+        bbox = celda.getchannel("A").point(lambda v: 255 if v > corte else 0).getbbox()
+        if not bbox:
+            sys.exit("La celda {} está vacía: revisa la rejilla.".format(len(piezas) + 1))
+        pieza = celda.crop(bbox)
+        piezas.append((pieza, centro_x(pieza)))
 
     # mismo lienzo cuadrado y misma escala para todas las poses
     lienzo_lado = max(max(p.width, p.height) for p, _ in piezas) + 2 * MARGEN

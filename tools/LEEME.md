@@ -133,6 +133,8 @@ El párroco debe dar el visto bueno a los textos antes de publicar.
 Si cambia el dibujo, se rehace la tira de fotogramas desde la imagen del
 generador (fondo magenta, 12 poses en rejilla de 4 columnas × 3 filas). El
 orden de las poses importa: js/lucia.js las nombra por su número (objeto `P`).
+La pose 12 (parpadeo) sale de `tools/lucia-parpadeo.webp`: la celda de la pose
+quieta con los ojos cerrados, retocada a mano; si cambia el dibujo hay que rehacerla.
 
 ```bash
 py tools/sprite_lucia.py tools/lucia-dibujo.webp

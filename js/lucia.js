@@ -18,7 +18,7 @@
     var quieto = mq('(prefers-reduced-motion: reduce)');
     var est = leer() || {}, pos = { r: est.r || 16, b: est.b || 16 };
     var silencio = !!est.silencio, plegada = mq('(max-width: 640px)') || !!est.plegada;
-    var D = null, n = 1, abierto = false, hover = false, saluda = 0, senala = false, orando = false, alterna = false;
+    var D = null, n = 1, abierto = false, hover = false, saluda = 0, senala = false, orando = false, alterna = false, parpadeo = false;
     var gesto = null, gestoHasta = 0, buscando = false;
     var pila = [], ultimoMov = Date.now(), ultimoClic = 0, latidos = 0, cargando = null, retener = false, tCons;
     // Caracas está en UTC−4 todo el año
@@ -62,12 +62,12 @@
 
     /* Poses de la lámina, en orden de lectura (tools/lucia-dibujo.webp) */
     var P = { palma: 0, saluda: 1, bienvenida: 2, quieta: 3, piensa: 4, senala: 5,
-              presenta: 6, libro: 7, ora: 8, alegria: 9, pena: 10, reposo: 11 };
+              presenta: 6, libro: 7, ora: 8, alegria: 9, pena: 10, reposo: 11, parpadeo: 12 };
     function pintar() {
         var ahora = Date.now(), sal = hover || saluda > ahora;
         if (gesto && gestoHasta && gestoHasta <= ahora) gesto = null;
         var p = orando ? 'ora' : buscando ? 'piensa' : sal ? 'saluda' : gesto ? gesto : senala ? 'senala'
-            : alterna ? (fiesta ? 'alegria' : 'palma') : 'quieta';
+            : alterna ? (fiesta ? 'alegria' : 'palma') : parpadeo ? 'parpadeo' : 'quieta';
         var f = P[p];
         dock.style.setProperty('--f', f < n ? f : 0);
         dock.classList.toggle('lucia-orando', orando);
@@ -283,12 +283,19 @@
     fig.addEventListener('pointercancel', function () { arr = null; dock.classList.remove('lucia-arrastra'); });
     W.addEventListener('resize', aplicarPos);
 
-    /* Oración tras 60 s quieto; cambio de pose en reposo con ritmo fijo, sin azar */
+    /* Oración tras 60 s quieto; parpadeo y cambio de pose en reposo con ritmo fijo, sin azar */
     setInterval(function () {
         latidos++;
         if (!orando && !abierto && Date.now() - ultimoMov > 60000) { orando = true; pintar(); }
         if ((orando && latidos % 4 === 0) || (fiesta && latidos % 6 === 0)) chispa();
     }, 1000);
+    var PESTANEO = [3200, 4700, 3900, 5600, 3400, 4300, 5100], ib = 0;
+    (function parpadear() {
+        setTimeout(function () {
+            parpadeo = true; pintar();
+            setTimeout(function () { parpadeo = false; pintar(); parpadear(); }, 150);
+        }, PESTANEO[ib++ % PESTANEO.length]);
+    })();
     var RITMO = [9000, 12000, 10500, 14000], ip = 0;
     (function alternar() {
         setTimeout(function () {
