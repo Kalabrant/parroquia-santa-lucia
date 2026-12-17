@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-16",
-   "diaLiturgico": "Miércoles de la 3a semana de Adviento",
-   "cita": "Evangelio según San Lucas 7,19-23.",
-   "texto": "los envió a decir al Señor: \"¿Eres tú el que ha de venir o debemos esperar a otro?\".\nCuando se presentaron ante él, le dijeron: \"Juan el Bautista nos envía a preguntarte: '¿Eres tú el que ha de venir o debemos esperar a otro?'\".\nEn esa ocasión, Jesús curó mucha gente de sus enfermedades, de sus dolencias y de los malos espíritus, y devolvió la vista a muchos ciegos.\nEntonces respondió a los enviados: \"Vayan a contar a Juan lo que han visto y oído: los ciegos ven, los paralíticos caminan, los leprosos son purificados y los sordos oyen, los muertos resucitan, la Buena Noticia es anunciada a los pobres.\n¡Y feliz aquel para quien yo no sea motivo de tropiezo!\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 45,6b-8.18.21b-25"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 85(84),9ab-10.11-12.13-14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 7,19-23"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-17",
    "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
@@ -143,6 +123,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 1,46-56"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-23",
+   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
+   "cita": "Evangelio según San Lucas 1,57-66.",
+   "texto": "Cuando llegó el tiempo en que Isabel debía ser madre, dio a luz un hijo.\nAl enterarse sus vecinos y parientes de la gran misericordia con que Dios la había tratado, se alegraban con ella.\nA los ocho días, se reunieron para circuncidar al niño, y querían llamarlo Zacarías, como su padre;\npero la madre dijo: \"No, debe llamarse Juan\".\nEllos le decían: \"No hay nadie en tu familia que lleve ese nombre\".\nEntonces preguntaron por señas al padre qué nombre quería que le pusieran.\nEste pidió una pizarra y escribió: \"Su nombre es Juan\". Todos quedaron admirados.\nY en ese mismo momento, Zacarías recuperó el habla y comenzó a alabar a Dios.\nEste acontecimiento produjo una gran impresión entre la gente de los alrededores, y se lo comentaba en toda la región montañosa de Judea.\nTodos los que se enteraron guardaban este recuerdo en su corazón y se decían: \"¿Qué llegará a ser este niño?\". Porque la mano del Señor estaba con él.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Malaquías 3,1-4.23-24"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 25(24),4-5.8-9.10.14"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 1,57-66"
     }
    ]
   }
