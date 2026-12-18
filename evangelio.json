@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-17",
-   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (17 dic.)",
-   "cita": "Evangelio según San Mateo 1,1-17.",
-   "texto": "Genealogía de Jesucristo, hijo de David, hijo de Abraham:\nAbraham fue padre de Isaac; Isaac, padre de Jacob; Jacob, padre de Judá y de sus hermanos.\nJudá fue padre de Fares y de Zará, y la madre de estos fue Tamar. Fares fue padre de Esrón;\nEsrón, padre de Arám; Arám, padre de Aminadab; Aminadab, padre de Naasón; Naasón, padre de Salmón.\nSalmón fue padre de Booz, y la madre de este fue Rahab. Booz fue padre de Obed, y la madre de este fue Rut. Obed fue padre de Jesé;\nJesé, padre del rey David. David fue padre de Salomón, y la madre de este fue la que había sido mujer de Urías.\nSalomón fue padre de Roboám; Roboám, padre de Abías; Abías, padre de Asá;\nAsá, padre de Josafat; Josafat, padre de Jorám; Jorám, padre de Ozías.\nOzías fue padre de Joatám; Joatám, padre de Acaz; Acaz, padre de Ezequías;\nEzequías, padre de Manasés. Manasés fue padre de Amón; Amón, padre de Josías;\nJosías, padre de Jeconías y de sus hermanos, durante el destierro en Babilonia.\nDespués del destierro en Babilonia: Jeconías fue padre de Salatiel; Salatiel, padre de Zorobabel;\nZorobabel, padre de Abiud; Abiud, padre de Eliacím; Eliacím, padre de Azor.\nAzor fue padre de Sadoc; Sadoc, padre de Aquím; Aquím, padre de Eliud;\nEliud, padre de Eleazar; Eleazar, padre de Matán; Matán, padre de Jacob.\nJacob fue padre de José, el esposo de María, de la cual nació Jesús, que es llamado Cristo.\nEl total de las generaciones es, por lo tanto: desde Abraham hasta David, catorce generaciones; desde David hasta el destierro en Babilonia, catorce generaciones; desde el destierro en Babilonia hasta Cristo, catorce generaciones.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Génesis 49,2.8-10"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 72(71),2.3-4ab.7-8.17"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 1,1-17"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-18",
    "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (18 dic.)",
@@ -143,6 +123,30 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 1,57-66"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "diaLiturgico": "La Natividad del Señor (Misa de medianoche)",
+   "cita": "Evangelio según San Lucas 2,1-14.",
+   "texto": "En aquella época apareció un decreto del emperador Augusto, ordenando que se realizara un censo en todo el mundo.\nEste primer censo tuvo lugar cuando Quirino gobernaba la Siria.\nY cada uno iba a inscribirse a su ciudad de origen.\nJosé, que pertenecía a la familia de David, salió de Nazaret, ciudad de Galilea, y se dirigió a Belén de Judea, la ciudad de David,\npara inscribirse con María, su esposa, que estaba embarazada.\nMientras se encontraban en Belén, le llegó el tiempo de ser madre;\ny María dio a luz a su Hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en el albergue.\nEn esa región acampaban unos pastores, que vigilaban por turno sus rebaños durante la noche.\nDe pronto, se les apareció el Angel del Señor y la gloria del Señor los envolvió con su luz. Ellos sintieron un gran temor,\npero el Angel les dijo: \"No teman, porque les traigo una buena noticia, una gran alegría para todo el pueblo:\nHoy, en la ciudad de David, les ha nacido un Salvador, que es el Mesías, el Señor.\nY esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre\".\nY junto con el Angel, apareció de pronto una multitud del ejército celestial, que alababa a Dios, diciendo:\n\"¡Gloria a Dios en las alturas, y en la tierra, paz a los hombres amados por él!\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 9,1-6"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 96(95),1-2a.2b-3.11-12.13"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Carta de San Pablo a Tito 2,11-14"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 2,1-14"
     }
    ]
   }
