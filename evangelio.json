@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-18",
-   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (18 dic.)",
-   "cita": "Evangelio según San Mateo 1,18-24.",
-   "texto": "Este fue el origen de Jesucristo:\nMaría, su madre, estaba comprometida con José y, cuando todavía no habían vivido juntos, concibió un hijo por obra del Espíritu Santo.\nJosé, su esposo, que era un hombre justo y no quería denunciarla públicamente, resolvió abandonarla en secreto.\nMientras pensaba en esto, el Angel del Señor se le apareció en sueños y le dijo: \"José, hijo de David, no temas recibir a María, tu esposa, porque lo que ha sido engendrado en ella proviene del Espíritu Santo.\nElla dará a luz un hijo, a quien pondrás el nombre de Jesús, porque él salvará a su Pueblo de todos sus pecados\".\nTodo esto sucedió para que se cumpliera lo que el Señor había anunciado por el Profeta:\nLa Virgen concebirá y dará a luz un hijo a quien pondrán el nombre de Emanuel, que traducido significa: \"Dios con nosotros\".\nAl despertar, José hizo lo que el Angel del Señor le había ordenado: llevó a María a su casa,\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Jeremías 23,5-8"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 72(71),2.12-13.18-19"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 1,18-24"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-19",
    "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (19 dic.)",
@@ -147,6 +127,30 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 2,1-14"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-25",
+   "diaLiturgico": "La Natividad del Señor (Misa de día)",
+   "cita": "Evangelio según San Juan 1,1-18.",
+   "texto": "Al principio existía la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios.\nAl principio estaba junto a Dios.\nTodas las cosas fueron hechas por medio de la Palabra y sin ella no se hizo nada de todo lo que existe.\nEn ella estaba la vida, y la vida era la luz de los hombres.\nLa luz brilla en las tinieblas, y las tinieblas no la percibieron.\nApareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nLa Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre.\nElla estaba en el mundo, y el mundo fue hecho por medio de ella, y el mundo no la conoció.\nVino a los suyos, y los suyos no la recibieron.\nPero a todos los que la recibieron, a los que creen en su Nombre, les dio el poder de llegar a ser hijos de Dios.\nEllos no nacieron de la sangre, ni por obra de la carne, ni de la voluntad del hombre, sino que fueron engendrados por Dios.\nY la Palabra se hizo carne y habitó entre nosotros. Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad.\nJuan da testimonio de él, al declarar: \"Este es aquel del que yo dije: El que viene después de mí me ha precedido, porque existía antes que yo\".\nDe su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia:\nporque la Ley fue dada por medio de Moisés, pero la gracia y la verdad nos han llegado por Jesucristo.\nNadie ha visto jamás a Dios; el que lo ha revelado es el Hijo único, que está en el seno del Padre.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de Isaías 52,7-10"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 98(97),1.2-3ab.3cd-4.5-6"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Carta a los Hebreos 1,1-6"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,1-18"
     }
    ]
   }
