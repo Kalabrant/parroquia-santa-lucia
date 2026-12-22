@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-21",
-   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (21 dic.)",
-   "cita": "Evangelio según San Lucas 1,39-45.",
-   "texto": "María partió y fue sin demora a un pueblo de la montaña de Judá.\nEntró en la casa de Zacarías y saludó a Isabel.\nApenas esta oyó el saludo de María, el niño saltó de alegría en su seno, e Isabel, llena del Espíritu Santo,\nexclamó: \"¡Tú eres bendita entre todas las mujeres y bendito es el fruto de tu vientre!\n¿Quién soy yo, para que la madre de mi Señor venga a visitarme?\nApenas oí tu saludo, el niño saltó de alegría en mi seno.\nFeliz de ti por haber creído que se cumplirá lo que te fue anunciado de parte del Señor\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Cantar de los Cantares 2,8-14"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 33(32),2-3.11-12.20-21"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 1,39-45"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-22",
    "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (22 dic.)",
@@ -151,6 +131,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 2,22-40"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-28",
+   "diaLiturgico": "Los Santos Inocentes",
+   "cita": "Evangelio según San Mateo 2,13-18.",
+   "texto": "Después de la partida de los magos, el Angel del Señor se apareció en sueños a José y le dijo: \"Levántate, toma al niño y a su madre, huye a Egipto y permanece allí hasta que yo te avise, porque Herodes va a buscar al niño para matarlo\".\nJosé se levantó, tomó de noche al niño y a su madre, y se fue a Egipto.\nAllí permaneció hasta la muerte de Herodes, para que se cumpliera lo que el Señor había anunciado por medio del Profeta: Desde Egipto llamé a mi hijo.\nAl verse engañado por los magos, Herodes se enfureció y mandó matar, en Belén y sus alrededores, a todos los niños menores de dos años, de acuerdo con la fecha que los magos le habían indicado.\nAsí se cumplió lo que había sido anunciado por el profeta Jeremías:\nEn Ramá se oyó una voz, hubo lágrimas y gemidos: es Raquel, que llora a sus hijos y no quiere que la consuelen, porque ya no existen.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 1,5-10.2,1-2"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 124(123),2-3.4-5.7b-8"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 2,13-18"
     }
    ]
   }
