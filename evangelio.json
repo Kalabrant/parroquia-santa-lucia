@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-22",
-   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (22 dic.)",
-   "cita": "Evangelio según San Lucas 1,46-56.",
-   "texto": "María dijo entonces:\n\"Mi alma canta la grandeza del Señor,\ny mi espíritu se estremece de gozo en Dios, mi Salvador,\nporque él miró con bondad la pequeñez de tu servidora.\nEn adelante todas las generaciones me llamarán feliz\".\nPorque el Todopoderoso ha hecho en mí grandes cosas:\n¡su Nombre es santo!\nSu misericordia se extiende de generación en generación\nsobre aquellos que lo temen.\nDesplegó la fuerza de su brazo, dispersó a los soberbios de corazón.\nDerribó a los poderosos de su trono y elevó a los humildes.\nColmó de bienes a los hambrientos\ny despidió a los ricos con las manos vacías.\nSocorrió a Israel, su servidor,\nacordándose de su misericordia,\ncomo lo había prometido a nuestros padres,\nen favor de Abraham y de su descendencia para siempre\".\nMaría permaneció con Isabel unos tres meses y luego regresó a su casa.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Primer Libro de Samuel 1,24-28"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Primer Libro de Samuel 2,1.4-5.6-7.8abcd"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 1,46-56"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-23",
    "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
@@ -151,6 +131,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 2,13-18"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "diaLiturgico": "5o día de la Octava de Navidad",
+   "cita": "Evangelio según San Lucas 2,22-35.",
+   "texto": "Cuando llegó el día fijado por la Ley de Moisés para la purificación, llevaron al niño a Jerusalén para presentarlo al Señor,\ncomo está escrito en la Ley: Todo varón primogénito será consagrado al Señor.\nTambién debían ofrecer en sacrificio un par de tórtolas o de pichones de paloma, como ordena la Ley del Señor.\nVivía entonces en Jerusalén un hombre llamado Simeón, que era justo y piadoso, y esperaba el consuelo de Israel. El Espíritu Santo estaba en él\ny le había revelado que no moriría antes de ver al Mesías del Señor.\nConducido por el mismo Espíritu, fue al Templo, y cuando los padres de Jesús llevaron al niño para cumplir con él las prescripciones de la Ley,\nSimeón lo tomó en sus brazos y alabó a Dios, diciendo:\n\"Ahora, Señor, puedes dejar que tu servidor muera en paz, como lo has prometido,\nporque mis ojos han visto la salvación\nque preparaste delante de todos los pueblos:\nluz para iluminar a las naciones paganas y gloria de tu pueblo Israel\".\nSu padre y su madre estaban admirados por lo que oían decir de él.\nSimeón, después de bendecirlos, dijo a María, la madre: \"Este niño será causa de caída y de elevación para muchos en Israel; será signo de contradicción,\ny a ti misma una espada te atravesará el corazón. Así se manifestarán claramente los pensamientos íntimos de muchos\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 2,3-11"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 96(95),1-2a.2b-3.5b-6"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 2,22-35"
     }
    ]
   }
