@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-23",
-   "diaLiturgico": "Feria de Adviento: Semana antes de Navidad (23 dic.)",
-   "cita": "Evangelio según San Lucas 1,57-66.",
-   "texto": "Cuando llegó el tiempo en que Isabel debía ser madre, dio a luz un hijo.\nAl enterarse sus vecinos y parientes de la gran misericordia con que Dios la había tratado, se alegraban con ella.\nA los ocho días, se reunieron para circuncidar al niño, y querían llamarlo Zacarías, como su padre;\npero la madre dijo: \"No, debe llamarse Juan\".\nEllos le decían: \"No hay nadie en tu familia que lleve ese nombre\".\nEntonces preguntaron por señas al padre qué nombre quería que le pusieran.\nEste pidió una pizarra y escribió: \"Su nombre es Juan\". Todos quedaron admirados.\nY en ese mismo momento, Zacarías recuperó el habla y comenzó a alabar a Dios.\nEste acontecimiento produjo una gran impresión entre la gente de los alrededores, y se lo comentaba en toda la región montañosa de Judea.\nTodos los que se enteraron guardaban este recuerdo en su corazón y se decían: \"¿Qué llegará a ser este niño?\". Porque la mano del Señor estaba con él.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Malaquías 3,1-4.23-24"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 25(24),4-5.8-9.10.14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 1,57-66"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-24",
    "diaLiturgico": "La Natividad del Señor (Misa de medianoche)",
@@ -151,6 +131,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 2,22-35"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "diaLiturgico": "6o día de la Octava de Navidad",
+   "cita": "Evangelio según San Lucas 2,36-40.",
+   "texto": "Estaba también allí una profetisa llamada Ana, hija de Fanuel, de la familia de Aser, mujer ya entrada en años, que, casada en su juventud, había vivido siete años con su marido.\nDesde entonces había permanecido viuda, y tenía ochenta y cuatro años. No se apartaba del Templo, sirviendo a Dios noche y día con ayunos y oraciones.\nSe presentó en ese mismo momento y se puso a dar gracias a Dios. Y hablaba acerca del niño a todos los que esperaban la redención de Jerusalén.\nDespués de cumplir todo lo que ordenaba la Ley del Señor, volvieron a su ciudad de Nazaret, en Galilea.\nEl niño iba creciendo y se fortalecía, lleno de sabiduría, y la gracia de Dios estaba con él.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 2,12-17"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 96(95),7-8a.8b-9.10"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 2,36-40"
     }
    ]
   }
