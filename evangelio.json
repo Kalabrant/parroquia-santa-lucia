@@ -1,31 +1,7 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-24",
-   "diaLiturgico": "La Natividad del Señor (Misa de medianoche)",
-   "cita": "Evangelio según San Lucas 2,1-14.",
-   "texto": "En aquella época apareció un decreto del emperador Augusto, ordenando que se realizara un censo en todo el mundo.\nEste primer censo tuvo lugar cuando Quirino gobernaba la Siria.\nY cada uno iba a inscribirse a su ciudad de origen.\nJosé, que pertenecía a la familia de David, salió de Nazaret, ciudad de Galilea, y se dirigió a Belén de Judea, la ciudad de David,\npara inscribirse con María, su esposa, que estaba embarazada.\nMientras se encontraban en Belén, le llegó el tiempo de ser madre;\ny María dio a luz a su Hijo primogénito, lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en el albergue.\nEn esa región acampaban unos pastores, que vigilaban por turno sus rebaños durante la noche.\nDe pronto, se les apareció el Angel del Señor y la gloria del Señor los envolvió con su luz. Ellos sintieron un gran temor,\npero el Angel les dijo: \"No teman, porque les traigo una buena noticia, una gran alegría para todo el pueblo:\nHoy, en la ciudad de David, les ha nacido un Salvador, que es el Mesías, el Señor.\nY esto les servirá de señal: encontrarán a un niño recién nacido envuelto en pañales y acostado en un pesebre\".\nY junto con el Angel, apareció de pronto una multitud del ejército celestial, que alababa a Dios, diciendo:\n\"¡Gloria a Dios en las alturas, y en la tierra, paz a los hombres amados por él!\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 9,1-6"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 96(95),1-2a.2b-3.11-12.13"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Carta de San Pablo a Tito 2,11-14"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 2,1-14"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-25",
    "diaLiturgico": "La Natividad del Señor (Misa de día)",
@@ -151,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 2,36-40"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-31",
+   "diaLiturgico": "7o día de la Octava de Navidad",
+   "cita": "Evangelio según San Juan 1,1-18.",
+   "texto": "Al principio existía la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios.\nAl principio estaba junto a Dios.\nTodas las cosas fueron hechas por medio de la Palabra y sin ella no se hizo nada de todo lo que existe.\nEn ella estaba la vida, y la vida era la luz de los hombres.\nLa luz brilla en las tinieblas, y las tinieblas no la percibieron.\nApareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nLa Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre.\nElla estaba en el mundo, y el mundo fue hecho por medio de ella, y el mundo no la conoció.\nVino a los suyos, y los suyos no la recibieron.\nPero a todos los que la recibieron, a los que creen en su Nombre, les dio el poder de llegar a ser hijos de Dios.\nEllos no nacieron de la sangre, ni por obra de la carne, ni de la voluntad del hombre, sino que fueron engendrados por Dios.\nY la Palabra se hizo carne y habitó entre nosotros. Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad.\nJuan da testimonio de él, al declarar: \"Este es aquel del que yo dije: El que viene después de mí me ha precedido, porque existía antes que yo\".\nDe su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia:\nporque la Ley fue dada por medio de Moisés, pero la gracia y la verdad nos han llegado por Jesucristo.\nNadie ha visto jamás a Dios; el que lo ha revelado es el Hijo único, que está en el seno del Padre.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 2,18-21"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 96(95),1-2.11-12.13"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,1-18"
     }
    ]
   }
