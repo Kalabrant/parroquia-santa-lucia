@@ -1,31 +1,7 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-25",
-   "diaLiturgico": "La Natividad del Señor (Misa de día)",
-   "cita": "Evangelio según San Juan 1,1-18.",
-   "texto": "Al principio existía la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios.\nAl principio estaba junto a Dios.\nTodas las cosas fueron hechas por medio de la Palabra y sin ella no se hizo nada de todo lo que existe.\nEn ella estaba la vida, y la vida era la luz de los hombres.\nLa luz brilla en las tinieblas, y las tinieblas no la percibieron.\nApareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nLa Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre.\nElla estaba en el mundo, y el mundo fue hecho por medio de ella, y el mundo no la conoció.\nVino a los suyos, y los suyos no la recibieron.\nPero a todos los que la recibieron, a los que creen en su Nombre, les dio el poder de llegar a ser hijos de Dios.\nEllos no nacieron de la sangre, ni por obra de la carne, ni de la voluntad del hombre, sino que fueron engendrados por Dios.\nY la Palabra se hizo carne y habitó entre nosotros. Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad.\nJuan da testimonio de él, al declarar: \"Este es aquel del que yo dije: El que viene después de mí me ha precedido, porque existía antes que yo\".\nDe su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia:\nporque la Ley fue dada por medio de Moisés, pero la gracia y la verdad nos han llegado por Jesucristo.\nNadie ha visto jamás a Dios; el que lo ha revelado es el Hijo único, que está en el seno del Padre.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de Isaías 52,7-10"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 98(97),1.2-3ab.3cd-4.5-6"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Carta a los Hebreos 1,1-6"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Juan 1,1-18"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-26",
    "diaLiturgico": "San Esteban, promártir",
@@ -147,6 +123,30 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Juan 1,1-18"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "diaLiturgico": "Santa María, Madre de Dios",
+   "cita": "Evangelio según San Lucas 2,16-21.",
+   "texto": "Los pastores fueron rápidamente y encontraron a María, a José, y al recién nacido acostado en el pesebre.\nAl verlo, contaron lo que habían oído decir sobre este niño,\ny todos los que los escuchaban quedaron admirados de lo que decían los pastores.\nMientras tanto, María conservaba estas cosas y las meditaba en su corazón.\nY los pastores volvieron, alabando y glorificando a Dios por todo lo que habían visto y oído, conforme al anuncio que habían recibido.\nOcho días después, llegó el tiempo de circuncidar al niño y se le puso el nombre de Jesús, nombre que le había sido dado por el Angel antes de su concepción.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Libro de los Números 6,22-27"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 67(66),2-3.5.6.8"
+    },
+    {
+     "tipo": "Segunda lectura",
+     "cita": "Carta de San Pablo a los Gálatas 4,4-7"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Lucas 2,16-21"
     }
    ]
   }
