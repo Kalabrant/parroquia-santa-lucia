@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-26",
-   "diaLiturgico": "San Esteban, promártir",
-   "cita": "Evangelio según San Mateo 10,17-22.",
-   "texto": "Jesús dijo a sus apóstoles:\nCuídense de los hombres, porque los entregarán a los tribunales y los azotarán en las sinagogas.\nA causa de mí, serán llevados ante gobernadores y reyes, para dar testimonio delante de ellos y de los paganos.\nCuando los entreguen, no se preocupen de cómo van a hablar o qué van a decir: lo que deban decir se les dará a conocer en ese momento,\nporque no serán ustedes los que hablarán, sino que el Espíritu de su Padre hablará en ustedes.\nEl hermano entregará a su hermano para que sea condenado a muerte, y el padre a su hijo; los hijos se rebelarán contra sus padres y los harán morir.\nUstedes serán odiados por todos a causa de mi Nombre, pero aquel que persevere hasta el fin se salvará.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de los Hechos de los Apóstoles 6,8-10.7,54-59"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 31(30),3cd-4.6.8ab.16bc.17"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 10,17-22"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-27",
    "diaLiturgico": "La Sagrada Familia de Jesús, María y José",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Lucas 2,16-21"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-02",
+   "diaLiturgico": "Feria de tiempo de Navidad (2 ene.)",
+   "cita": "Evangelio según San Juan 1,19-28.",
+   "texto": "Este es el testimonio que dio Juan, cuando los judíos enviaron sacerdotes y levitas desde Jerusalén, para preguntarle: \"¿Quién eres tú?\".\nEl confesó y no lo ocultó, sino que dijo claramente: \"Yo no soy el Mesías\".\n\"¿Quién eres, entonces?\", le preguntaron: \"¿Eres Elías?\". Juan dijo: \"No\". \"¿Eres el Profeta?\". \"Tampoco\", respondió.\nEllos insistieron: \"¿Quién eres, para que podamos dar una respuesta a los que nos han enviado? ¿Qué dices de ti mismo?\".\nY él les dijo: \"Yo soy una voz que grita en el desierto: Allanen el camino del Señor, como dijo el profeta Isaías\".\nAlgunos de los enviados eran fariseos,\ny volvieron a preguntarle: \"¿Por qué bautizas, entonces, si tu no eres el Mesías, ni Elías, ni el Profeta?\".\nJuan respondió: \"Yo bautizo con agua, pero en medio de ustedes hay alguien al que ustedes no conocen:\nél viene después de mí, y yo no soy digno de desatar la correa de su sandalia\".\nTodo esto sucedió en Betania, al otro lado del Jordán, donde Juan bautizaba.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 2,22-28"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 98(97),1.2-3ab.3cd-4"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,19-28"
     }
    ]
   }
