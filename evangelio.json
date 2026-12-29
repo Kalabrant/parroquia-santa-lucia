@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-28",
-   "diaLiturgico": "Los Santos Inocentes",
-   "cita": "Evangelio según San Mateo 2,13-18.",
-   "texto": "Después de la partida de los magos, el Angel del Señor se apareció en sueños a José y le dijo: \"Levántate, toma al niño y a su madre, huye a Egipto y permanece allí hasta que yo te avise, porque Herodes va a buscar al niño para matarlo\".\nJosé se levantó, tomó de noche al niño y a su madre, y se fue a Egipto.\nAllí permaneció hasta la muerte de Herodes, para que se cumpliera lo que el Señor había anunciado por medio del Profeta: Desde Egipto llamé a mi hijo.\nAl verse engañado por los magos, Herodes se enfureció y mandó matar, en Belén y sus alrededores, a todos los niños menores de dos años, de acuerdo con la fecha que los magos le habían indicado.\nAsí se cumplió lo que había sido anunciado por el profeta Jeremías:\nEn Ramá se oyó una voz, hubo lágrimas y gemidos: es Raquel, que llora a sus hijos y no quiere que la consuelen, porque ya no existen.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Epístola I de San Juan 1,5-10.2,1-2"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 124(123),2-3.4-5.7b-8"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Mateo 2,13-18"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-29",
    "diaLiturgico": "5o día de la Octava de Navidad",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Juan 1,1-18"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-04",
+   "diaLiturgico": "Feria de tiempo de Navidad (4 ene.)",
+   "cita": "Evangelio según San Juan 1,35-42.",
+   "texto": "Estaba Juan Bautista otra vez allí con dos de sus discípulos\ny, mirando a Jesús que pasaba, dijo: \"Este es el Cordero de Dios\".\nLos dos discípulos, al oírlo hablar así, siguieron a Jesús.\nEl se dio vuelta y, viendo que lo seguían, les preguntó: \"¿Qué quieren?\". Ellos le respondieron: \"Rabbí -que traducido significa Maestro- ¿dónde vives?\".\n\"Vengan y lo verán\", les dijo. Fueron, vieron dónde vivía y se quedaron con él ese día. Era alrededor de las cuatro de la tarde.\nUno de los dos que oyeron las palabras de Juan y siguieron a Jesús era Andrés, el hermano de Simón Pedro.\nAl primero que encontró fue a su propio hermano Simón, y le dijo: \"Hemos encontrado al Mesías\", que traducido significa Cristo.\nEntonces lo llevó a donde estaba Jesús. Jesús lo miró y le dijo: \"Tú eres Simón, el hijo de Juan: tú te llamarás Cefas\", que traducido significa Pedro.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 3,7-10"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 98(97),1.7-8.9"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,35-42"
     }
    ]
   }
