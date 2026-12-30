@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-29",
-   "diaLiturgico": "5o día de la Octava de Navidad",
-   "cita": "Evangelio según San Lucas 2,22-35.",
-   "texto": "Cuando llegó el día fijado por la Ley de Moisés para la purificación, llevaron al niño a Jerusalén para presentarlo al Señor,\ncomo está escrito en la Ley: Todo varón primogénito será consagrado al Señor.\nTambién debían ofrecer en sacrificio un par de tórtolas o de pichones de paloma, como ordena la Ley del Señor.\nVivía entonces en Jerusalén un hombre llamado Simeón, que era justo y piadoso, y esperaba el consuelo de Israel. El Espíritu Santo estaba en él\ny le había revelado que no moriría antes de ver al Mesías del Señor.\nConducido por el mismo Espíritu, fue al Templo, y cuando los padres de Jesús llevaron al niño para cumplir con él las prescripciones de la Ley,\nSimeón lo tomó en sus brazos y alabó a Dios, diciendo:\n\"Ahora, Señor, puedes dejar que tu servidor muera en paz, como lo has prometido,\nporque mis ojos han visto la salvación\nque preparaste delante de todos los pueblos:\nluz para iluminar a las naciones paganas y gloria de tu pueblo Israel\".\nSu padre y su madre estaban admirados por lo que oían decir de él.\nSimeón, después de bendecirlos, dijo a María, la madre: \"Este niño será causa de caída y de elevación para muchos en Israel; será signo de contradicción,\ny a ti misma una espada te atravesará el corazón. Así se manifestarán claramente los pensamientos íntimos de muchos\".\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Epístola I de San Juan 2,3-11"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 96(95),1-2a.2b-3.5b-6"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 2,22-35"
-    }
-   ]
-  },
   {
    "fecha": "2026-12-30",
    "diaLiturgico": "6o día de la Octava de Navidad",
@@ -147,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Juan 1,35-42"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-05",
+   "diaLiturgico": "Feria de tiempo de Navidad (5 ene.)",
+   "cita": "Evangelio según San Juan 1,43-51.",
+   "texto": "Jesús resolvió partir hacia Galilea. Encontró a Felipe y le dijo: \"Sígueme\".\nFelipe era de Betsaida, la ciudad de Andrés y de Pedro.\nFelipe encontró a Natanael y le dijo: \"Hemos hallado a aquel de quien se habla en la Ley de Moisés y en los Profetas. Es Jesús, el hijo de José de Nazaret\".\nNatanael le preguntó: \"¿Acaso puede salir algo bueno de Nazaret?\". \"Ven y verás\", le dijo Felipe.\nAl ver llegar a Natanael, Jesús dijo: \"Este es un verdadero israelita, un hombre sin doblez\".\n\"¿De dónde me conoces?\", le preguntó Natanael. Jesús le respondió: \"Yo te vi antes que Felipe te llamara, cuando estabas debajo de la higuera\".\nNatanael le respondió: \"Maestro, tú eres el Hijo de Dios, tú eres el Rey de Israel\".\nJesús continuó: \"Porque te dije: 'Te vi debajo de la higuera', crees . Verás cosas más grandes todavía\".\nY agregó: \"Les aseguro que verán el cielo abierto, y a los ángeles de Dios subir y bajar sobre el Hijo del hombre.\"\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 3,11-21"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 100(99),1-5"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Juan 1,43-51"
     }
    ]
   }
