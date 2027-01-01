@@ -1,27 +1,7 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2026-12-31",
-   "diaLiturgico": "7o día de la Octava de Navidad",
-   "cita": "Evangelio según San Juan 1,1-18.",
-   "texto": "Al principio existía la Palabra, y la Palabra estaba junto a Dios, y la Palabra era Dios.\nAl principio estaba junto a Dios.\nTodas las cosas fueron hechas por medio de la Palabra y sin ella no se hizo nada de todo lo que existe.\nEn ella estaba la vida, y la vida era la luz de los hombres.\nLa luz brilla en las tinieblas, y las tinieblas no la percibieron.\nApareció un hombre enviado por Dios, que se llamaba Juan.\nVino como testigo, para dar testimonio de la luz, para que todos creyeran por medio de él.\nEl no era la luz, sino el testigo de la luz.\nLa Palabra era la luz verdadera que, al venir a este mundo, ilumina a todo hombre.\nElla estaba en el mundo, y el mundo fue hecho por medio de ella, y el mundo no la conoció.\nVino a los suyos, y los suyos no la recibieron.\nPero a todos los que la recibieron, a los que creen en su Nombre, les dio el poder de llegar a ser hijos de Dios.\nEllos no nacieron de la sangre, ni por obra de la carne, ni de la voluntad del hombre, sino que fueron engendrados por Dios.\nY la Palabra se hizo carne y habitó entre nosotros. Y nosotros hemos visto su gloria, la gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad.\nJuan da testimonio de él, al declarar: \"Este es aquel del que yo dije: El que viene después de mí me ha precedido, porque existía antes que yo\".\nDe su plenitud, todos nosotros hemos participado y hemos recibido gracia sobre gracia:\nporque la Ley fue dada por medio de Moisés, pero la gracia y la verdad nos han llegado por Jesucristo.\nNadie ha visto jamás a Dios; el que lo ha revelado es el Hijo único, que está en el seno del Padre.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Epístola I de San Juan 2,18-21"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 96(95),1-2.11-12.13"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Juan 1,1-18"
-    }
-   ]
-  },
   {
    "fecha": "2027-01-01",
    "diaLiturgico": "Santa María, Madre de Dios",
@@ -151,6 +131,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 2,1-12"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-07",
+   "diaLiturgico": "1er día después de la Epifanía del Señor",
+   "cita": "Evangelio según San Mateo 4,12-17.23-25.",
+   "texto": "Cuando Jesús se enteró de que Juan había sido arrestado, se retiró a Galilea.\nY, dejando Nazaret, se estableció en Cafarnaún, a orillas del lago, en los confines de Zabulón y Neftalí,\npara que se cumpliera lo que había sido anunciado por el profeta Isaías:\n¡Tierra de Zabulón, tierra de Neftalí, camino del mar, país de la Transjordania, Galilea de las naciones!\nEl pueblo que se hallaba en tinieblas vio una gran luz; sobre los que vivían en las oscuras regiones de la muerte, se levantó una luz.\nA partir de ese momento, Jesús comenzó a proclamar: \"Conviértanse, porque el Reino de los Cielos está cerca\".\nJesús recorría toda la Galilea, enseñando en las sinagogas, proclamando la Buena Noticia del Reino y curando todas las enfermedades y dolencias de la gente.\nSu fama se extendió por toda la Siria, y le llevaban a todos los enfermos, afligidos por diversas enfermedades y sufrimientos: endemoniados, epilépticos y paralíticos, y él los curaba.\nLo seguían grandes multitudes que llegaban de Galilea, de la Decápolis, de Jerusalén, de Judea y de la Transjordania.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 3,22-24.4,1-6"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 2,7-8.10-12a"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Mateo 4,12-17.23-25"
     }
    ]
   }
