@@ -1,31 +1,7 @@
 {
- "actualizado": "2027-01-01",
+ "actualizado": "2027-01-02",
  "fuente": "evangelizo.org",
  "dias": [
-  {
-   "fecha": "2027-01-01",
-   "diaLiturgico": "Santa María, Madre de Dios",
-   "cita": "Evangelio según San Lucas 2,16-21.",
-   "texto": "Los pastores fueron rápidamente y encontraron a María, a José, y al recién nacido acostado en el pesebre.\nAl verlo, contaron lo que habían oído decir sobre este niño,\ny todos los que los escuchaban quedaron admirados de lo que decían los pastores.\nMientras tanto, María conservaba estas cosas y las meditaba en su corazón.\nY los pastores volvieron, alabando y glorificando a Dios por todo lo que habían visto y oído, conforme al anuncio que habían recibido.\nOcho días después, llegó el tiempo de circuncidar al niño y se le puso el nombre de Jesús, nombre que le había sido dado por el Angel antes de su concepción.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
-   "lecturas": [
-    {
-     "tipo": "Primera lectura",
-     "cita": "Libro de los Números 6,22-27"
-    },
-    {
-     "tipo": "Salmo responsorial",
-     "cita": "Salmo 67(66),2-3.5.6.8"
-    },
-    {
-     "tipo": "Segunda lectura",
-     "cita": "Carta de San Pablo a los Gálatas 4,4-7"
-    },
-    {
-     "tipo": "Evangelio",
-     "cita": "Evangelio según San Lucas 2,16-21"
-    }
-   ]
-  },
   {
    "fecha": "2027-01-02",
    "diaLiturgico": "Feria de tiempo de Navidad (2 ene.)",
@@ -151,6 +127,26 @@
     {
      "tipo": "Evangelio",
      "cita": "Evangelio según San Mateo 4,12-17.23-25"
+    }
+   ]
+  },
+  {
+   "fecha": "2027-01-08",
+   "diaLiturgico": "2o día después de la Epifanía del Señor",
+   "cita": "Evangelio según San Marcos 6,34-44.",
+   "texto": "Al desembarcar, Jesús vio una gran muchedumbre y se compadeció de ella, porque eran como ovejas sin pastor, y estuvo enseñándoles largo rato.\nComo se había hecho tarde, sus discípulos se acercaron y le dijeron: \"Este es un lugar desierto, y ya es muy tarde.\nDespide a la gente, para que vaya a las poblaciones cercanas a comprar algo para comer\".\nEl respondió: \"Denles de comer ustedes mismos\". Ellos le dijeron: \"Habría que comprar pan por valor de doscientos denarios para dar de comer a todos\".\nJesús preguntó: \"¿Cuántos panes tienen ustedes? Vayan a ver\". Después de averiguarlo, dijeron: \"Cinco panes y dos pescados\".\nEl les ordenó que hicieran sentar a todos en grupos, sobre la hierba verde,\ny la gente se sentó en grupos de cien y de cincuenta.\nEntonces él tomó los cinco panes y los dos pescados, y levantando los ojos al cielo, pronunció la bendición, partió los panes y los fue entregando a sus discípulos para que los distribuyeran. También repartió los dos pescados entre la gente.\nTodos comieron hasta saciarse,\ny se recogieron doce canastas llenas de sobras de pan y de restos de pescado.\nLos que comieron eran cinco mil hombres.\nExtraído de la Biblia: Libro del Pueblo de Dios.\nPara recibir cada mañana el Evangelio por correo electrónico, registrarse: evangeliodeldia.org",
+   "lecturas": [
+    {
+     "tipo": "Primera lectura",
+     "cita": "Epístola I de San Juan 4,7-10"
+    },
+    {
+     "tipo": "Salmo responsorial",
+     "cita": "Salmo 72(71),1-2.3-4ab.7-8"
+    },
+    {
+     "tipo": "Evangelio",
+     "cita": "Evangelio según San Marcos 6,34-44"
     }
    ]
   }
